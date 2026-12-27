@@ -21,13 +21,13 @@ export const socialLinks: SocialLink[] = [
   {
     id: 'email',
     name: 'Email',
-    url: 'mailto:anissatrilahitani2@gmail.com',
+    url: 'mailto:lahitanianissa32@gmail.com',
     icon: 'mail',
   },
   {
     id: 'phone',
     name: 'Phone',
-    url: 'tel:+6285294943505',
+    url: 'tel:+353833137199',
     icon: 'phone',
   },
 ]

@@ -1,9 +1,9 @@
-// app/metadata.ts
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Anissa Tri Lahitani | Portfolio',
-  description: 'Backend Developer & Machine Learning Enthusiast',
+  description:
+    'MSc student in Data & Computational Science at University College Dublin.',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },

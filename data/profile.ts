@@ -1,0 +1,52 @@
+export const profile = {
+  name: 'Anissa Tri Lahitani',
+  shortName: 'Anissa',
+  location: 'Sandyford View, Dublin, Ireland',
+  phone: '+353 83 313 7199',
+  email: 'lahitanianissa32@gmail.com',
+  github: 'https://github.com/anissatrilahitani',
+  linkedin: 'https://www.linkedin.com/in/anissa-tri-lahitani/',
+  cv: '/resume.pdf',
+  headline:
+    'MSc student in Data & Computational Science at University College Dublin',
+  summary:
+    'MSc student in Data & Computational Science at University College Dublin, with a Bachelor of Informatics Engineering. I work with Python, R, SQL and Excel, and I have built web applications in PHP/Laravel and a YOLOv8 sign-language learning system. I am looking for a graduate, internship or junior role in data, software or related technology work.',
+}
+
+export const news = [
+  {
+    date: 'Autumn 2026',
+    text: 'Completed coursework projects on customer churn and Ireland earnings at University College Dublin.',
+  },
+  {
+    date: '2026',
+    text: 'Started the MSc in Data & Computational Science at University College Dublin.',
+  },
+  {
+    date: 'Aug 2025',
+    text: 'Began teaching English and mathematics at SDN Awilega.',
+  },
+  {
+    date: 'Jul 2025',
+    text: 'Started freelancing as a social media content producer on Instagram.',
+  },
+  {
+    date: '2025',
+    text: 'Graduated in Informatics Engineering from UIN Sunan Gunung Djati Bandung.',
+  },
+]
+
+export const newsMore = [
+  {
+    date: 'Dec 2024',
+    text: 'Finished a data analyst assistant role at DPMPTSP Kabupaten Sumedang, including a Laravel website for the office.',
+  },
+  {
+    date: '2024',
+    text: 'Earned the Certified International Specialist in Data Engineering (Foundation) from PASAS Institute.',
+  },
+  {
+    date: 'Aug 2022',
+    text: 'Began teaching English and mathematics at TKM Lansia Berkah.',
+  },
+]

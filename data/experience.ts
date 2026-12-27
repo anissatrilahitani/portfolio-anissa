@@ -1,4 +1,3 @@
-// data/experience.ts
 export interface Experience {
   id: string
   title: string
@@ -12,42 +11,106 @@ export interface Experience {
 }
 
 export const experiences: Experience[] = [
-  // Freelance Experience
   {
-    id: 'freelance-assessment',
-    title: 'Freelance System Information Assessment Report',
-    company: 'Raudhatul Athfal',
-    location: 'Remote',
-    startDate: 'July 2025',
-    endDate: 'July 2025',
+    id: 'sdn-awilega',
+    title: 'English and Mathematics Teacher',
+    company: 'SDN Awilega',
+    location: 'Indonesia',
+    startDate: 'Aug 2025',
+    endDate: 'Aug 2026',
     description:
-      'Developed a web-based information system for system assessment and reporting purposes as a freelance project.',
+      'Taught basic English to grades 3–5 and mathematics to grade 3 students.',
     achievements: [
-      'Built backend services using NestJS with TypeScript to handle data processing and business logic',
-      'Designed and implemented RESTful APIs to support system functionality',
-      'Developed the frontend using Next.js, JavaScript, and Tailwind CSS for a responsive user interface',
-      'Managed and integrated the database using PostgreSQL, including data modeling and CRUD operations',
+      'Taught basic English to grades 3–5 and mathematics to grade 3 students.',
     ],
     type: 'work',
   },
-  // Internship Experience
   {
-    id: 'backend-assistant',
-    title: 'Backend Developer Assistant',
-    company:
-      'Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Sumedang',
-    location: 'Sumedang, Indonesia',
-    startDate: 'September 2024',
-    endDate: 'December 2024',
+    id: 'freelance-social',
+    title: 'Freelance Social Media Content Producer',
+    company: 'Instagram',
+    location: 'Remote',
+    startDate: 'Jul 2025',
+    endDate: 'Present',
     description:
-      'Assisted in backend development for processing, managing, and validating business registration data for micro, small, and medium enterprises (UMKM).',
+      'Create, edit and publish Instagram content, and use reach and engagement figures to decide what to post next.',
     achievements: [
-      'Assisted in processing, managing, and validating business registration (NIB) data for UMKM using structured backend workflows',
-      'Supported CRUD operations for UMKM data, ensuring data accuracy, consistency, and integrity in the database',
-      'Assisted in data verification, cleaning, and normalization to maintain compliant and reliable records',
-      'Collaborated in designing backend data flows and system logic based on business requirements',
-      'Helped integrate backend processes with internal systems to support efficient data management and reporting',
+      'Create, edit and publish Instagram content, and use reach and engagement figures to decide what to post next.',
+    ],
+    type: 'freelance',
+  },
+  {
+    id: 'dpmptsp',
+    title: 'Data Analyst Assistant',
+    company: 'DPMPTSP Kabupaten Sumedang',
+    location: 'Sumedang, Indonesia',
+    startDate: 'Sep 2024',
+    endDate: 'Dec 2024',
+    description:
+      'Organised and checked business registration (NIB) data for local UMKM, supported the public with records, built a Laravel website, and prepared Mall Pelayanan Publik reports.',
+    achievements: [
+      'Organised and checked business registration (NIB) data for local UMKM using Excel.',
+      'Helped members of the public create, update and verify their business records.',
+      'Built a new DPMPTSP website in PHP with the Laravel framework. The office IT team later studied this work because Laravel was not yet in use in the team.',
+      'Prepared Mall Pelayanan Publik (MPP) reports for Q1, Q2 and Q3 2024: office NIB data (DP.NIB Kantor), project data (DP.Proyek), risk-based business licensing reports for Kabupaten Sumedang, and the permit list (List Izin).',
+    ],
+    type: 'internship',
+  },
+  {
+    id: 'food-sales',
+    title: 'Part-time Food Sales Assistant',
+    company: 'Local food seller',
+    location: 'Indonesia',
+    startDate: 'Mar 2024',
+    endDate: 'Apr 2025',
+    description:
+      'Sold food such as risol and packed rice meals on university class days, usually from 8:00 to 16:00.',
+    achievements: [
+      'Sold food such as risol and packed rice meals on university class days, usually from 8:00 to 16:00.',
     ],
     type: 'work',
+  },
+  {
+    id: 'small-gift',
+    title: 'Small Gift Business',
+    company: 'Bouquets and balloons',
+    location: 'Indonesia',
+    startDate: 'Jan 2024',
+    endDate: 'May 2025',
+    description:
+      'Took customer orders on WhatsApp with a small team of friends, then helped make and send flower bouquets and balloons.',
+    achievements: [
+      'Took customer orders on WhatsApp with a small team of friends, then helped make and send flower bouquets and balloons.',
+    ],
+    type: 'work',
+  },
+  {
+    id: 'tkm-teacher',
+    title: 'English and Mathematics Teacher',
+    company: 'TKM Lansia Berkah',
+    location: 'Sumedang, Indonesia',
+    startDate: 'Aug 2022',
+    endDate: 'Jan 2024',
+    description:
+      'Taught basic English vocabulary and simple mathematics to children in local communities.',
+    achievements: [
+      'Taught basic English vocabulary and simple mathematics to children in local communities.',
+    ],
+    type: 'work',
+  },
+]
+
+export const additionalExperience = [
+  {
+    id: 'sema-fst',
+    title: 'SEMA FST',
+    period: '2023–2024',
+    text: 'Recorded official letters, supported administration and helped organise faculty events.',
+  },
+  {
+    id: 'orientation',
+    title: 'Orientation Staff',
+    period: '2022–2023',
+    text: 'Served as event MC and helped coordinate schedules with organising committees.',
   },
 ]

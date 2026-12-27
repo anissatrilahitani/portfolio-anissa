@@ -1,0 +1,256 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+import Image from 'next/image'
+import Link from 'next/link'
+import { Github, Linkedin, Mail, Plus } from 'lucide-react'
+import { profile, news, newsMore } from '@/data/profile'
+import { projects, thesis } from '@/data/projects'
+import { experiences, additionalExperience } from '@/data/experience'
+import { education, certifications } from '@/data/education'
+import { skillGroups } from '@/data/skills'
+
+function range(start: string, end: string) {
+  return `${start} – ${end}`
+}
+
+export function LabHome() {
+  const [ready, setReady] = useState(false)
+  const [newsOpen, setNewsOpen] = useState(false)
+  const [bibOpen, setBibOpen] = useState(false)
+
+  useEffect(() => {
+    const id = window.setTimeout(() => setReady(true), 20)
+    return () => window.clearTimeout(id)
+  }, [])
+
+  return (
+    <div className={`lab-page ${ready ? 'ready' : ''}`}>
+      <main className="lab-main">
+        <section className="lab-top">
+          <div>
+            <h1>
+              <span className="mk">{profile.name}</span>
+            </h1>
+            <p>
+              Hi, I&apos;m {profile.shortName}. I&apos;m an MSc student in{' '}
+              <b>Data &amp; Computational Science</b> at{' '}
+              <a className="hl" href="https://www.ucd.ie">
+                University College Dublin
+              </a>
+              .
+            </p>
+            <p>
+              I work with <b>Python, R, SQL and Excel</b>, and I have built web
+              applications in PHP/Laravel and a YOLOv8 sign-language learning
+              system. My bachelor&apos;s degree is in Informatics Engineering
+              from{' '}
+              <a className="hl" href="https://uinsgd.ac.id">
+                UIN Sunan Gunung Djati Bandung
+              </a>
+              .
+            </p>
+            <p>
+              I am looking for a graduate, internship or junior role in data,
+              software or related technology work. I am based in{' '}
+              <b>Dublin, Ireland</b>.
+            </p>
+          </div>
+          <div className="lab-me">
+            <Image
+              src="/images/anissa.png"
+              alt={profile.name}
+              width={220}
+              height={220}
+              priority
+            />
+            <div className="lab-icons">
+              <a href={profile.github} aria-label="GitHub" target="_blank" rel="noreferrer">
+                <Github size={20} />
+              </a>
+              <a href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noreferrer">
+                <Linkedin size={20} />
+              </a>
+              <a href={`mailto:${profile.email}`} aria-label="Email">
+                <Mail size={20} />
+              </a>
+            </div>
+            <div className="lab-pills">
+              <a href={`mailto:${profile.email}`}>Say Hello</a>
+              <a href={profile.cv}>CV</a>
+            </div>
+          </div>
+        </section>
+
+        <h2 id="news">News</h2>
+        <div className="lab-news">
+          <ul>
+            {news.map((item) => (
+              <li key={item.date + item.text}>
+                <time>{item.date}</time>
+                <span>{item.text}</span>
+              </li>
+            ))}
+          </ul>
+          <div className={`lab-more ${newsOpen ? 'open' : ''}`}>
+            <ul>
+              {newsMore.map((item) => (
+                <li key={item.date + item.text}>
+                  <time>{item.date}</time>
+                  <span>{item.text}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <button
+            className="lab-showmore"
+            type="button"
+            aria-expanded={newsOpen}
+            onClick={() => setNewsOpen((open) => !open)}
+          >
+            <Plus size={16} />
+            <span>{newsOpen ? 'show less' : 'show more'}</span>
+          </button>
+        </div>
+
+        <h2 className="peach" id="projects">
+          Projects
+        </h2>
+        <div className="lab-pubs">
+          {projects.map((project) => (
+            <article className="lab-pub" key={project.id}>
+              <div className="lab-th">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  width={200}
+                  height={125}
+                />
+              </div>
+              <div>
+                <span className="lab-tag">{project.kind}</span>
+                <h3>
+                  <Link href={`/projects/${project.id}`}>{project.title}</Link>
+                </h3>
+                <p className="au">{project.description}</p>
+                <p className="ve">
+                  {project.period} · {project.technologies.join(', ')}
+                </p>
+                <div className="lab-btns">
+                  <Link href={`/projects/${project.id}`}>Project</Link>
+                  {project.liveUrl && (
+                    <a href={project.liveUrl} target="_blank" rel="noreferrer">
+                      Demo
+                    </a>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <h2 className="peach" id="thesis">
+          Undergraduate Final Project
+        </h2>
+        <div className="lab-pubs">
+          <article className="lab-pub">
+            <div className="lab-th">
+              <Image
+                src={thesis.image}
+                alt="Sibiku home screen"
+                width={200}
+                height={125}
+              />
+            </div>
+            <div>
+              <span className="lab-tag">Undergraduate final project</span>
+              <h3>
+                <a href={thesis.demo} target="_blank" rel="noreferrer">
+                  {thesis.title}
+                </a>
+              </h3>
+              <p className="au">
+                <b>{thesis.author}</b>
+              </p>
+              <p className="ve">{thesis.venue}</p>
+              <div className="lab-btns">
+                <a href={thesis.demo} target="_blank" rel="noreferrer">
+                  Demo
+                </a>
+                <button
+                  type="button"
+                  aria-expanded={bibOpen}
+                  onClick={() => setBibOpen((open) => !open)}
+                >
+                  BibTeX
+                </button>
+              </div>
+              <div className={`lab-bib ${bibOpen ? 'open' : ''}`}>
+                <div>
+                  <pre>{thesis.bibtex}</pre>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h2 id="skills">Skills</h2>
+        <div className="lab-news">
+          {skillGroups.map((group) => (
+            <div className="lab-skill-group" key={group.name}>
+              <b>{group.name}</b>
+              <ul className="lab-certs">
+                {group.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+
+        <h2 id="experience">Experience</h2>
+        <div className="lab-news">
+          <ul>
+            {experiences.map((item) => (
+              <li key={item.id}>
+                <time>{range(item.startDate, item.endDate)}</time>
+                <span>
+                  <b>{item.title}</b>, {item.company}. {item.description}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <ul className="lab-certs">
+            {additionalExperience.map((item) => (
+              <li key={item.id}>
+                {item.title} · {item.period}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <h2 id="education">Education</h2>
+        <div className="lab-news">
+          <ul>
+            {education.map((item) => (
+              <li key={item.id}>
+                <time>{range(item.startDate, item.endDate)}</time>
+                <span>
+                  <b>{item.degree}</b>, {item.institution}.
+                  {item.description ? ` ${item.description}` : ''}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <ul className="lab-certs">
+            {certifications.map((cert) => (
+              <li key={cert.name}>
+                {cert.name} <em>· {cert.issuer}, {cert.year}</em>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </main>
+    </div>
+  )
+}

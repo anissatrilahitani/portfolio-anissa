@@ -1,5 +1,5 @@
-import { ExperienceTimeline } from "@/components/experience/experience-timeline";
+import { redirect } from 'next/navigation'
 
 export default function ExperiencePage() {
-  return <ExperienceTimeline />;
+  redirect('/#experience')
 }

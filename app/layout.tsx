@@ -3,21 +3,22 @@ import { ClientLayout } from './client-layout'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Anissa Tri Lahitani | Backend Developer',
+  title: 'Anissa Tri Lahitani | Data & Computational Science',
   description:
-    'Backend-focused Fullstack Developer specializing in building scalable, efficient, and reliable APIs and systems, with experience in frontend development.',
+    'MSc student in Data & Computational Science at University College Dublin. Python, R, machine learning, and web applications.',
   metadataBase: new URL('https://anissatrilahitani.com'),
-
-  // Basic metadata
   applicationName: 'Anissa Tri Lahitani Portfolio',
   authors: [{ name: 'Anissa Tri Lahitani' }],
-  keywords: ['Backend Developer', 'Next.js', 'React', 'Backend Developer'],
-
+  keywords: [
+    'Anissa Tri Lahitani',
+    'Data Science',
+    'Machine Learning',
+    'University College Dublin',
+  ],
   icons: {
     icon: [{ url: '/favicon.ico' }, { url: '/icon.png', type: 'image/png' }],
     apple: { url: '/apple-touch-icon.png' },
   },
-
   alternates: {
     canonical: 'https://anissatrilahitani.com',
   },

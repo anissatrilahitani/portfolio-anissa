@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="DPMPTSP Laravel website">
+  <rect width="320" height="200" fill="#FAD0DC"/>
+  <rect x="36" y="40" width="248" height="128" rx="10" fill="#fff"/>
+  <rect x="36" y="40" width="248" height="28" rx="10" fill="#1B2A41"/>
+  <circle cx="54" cy="54" r="4" fill="#FAD0DC"/>
+  <circle cx="68" cy="54" r="4" fill="#FAD0DC"/>
+  <circle cx="82" cy="54" r="4" fill="#FAD0DC"/>
+  <rect x="56" y="86" width="120" height="12" rx="4" fill="#1B2A41"/>
+  <rect x="56" y="108" width="208" height="8" rx="4" fill="#EEE6E8"/>
+  <rect x="56" y="124" width="176" height="8" rx="4" fill="#EEE6E8"/>
+  <rect x="56" y="140" width="92" height="16" rx="8" fill="#C2316A"/>
+  <text x="48" y="30" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">DPMPTSP website · PHP / Laravel</text>
+</svg>

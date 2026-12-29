@@ -512,11 +512,11 @@ export const projects: Project[] = [
   },
   {
     id: 'melekinfo-portal',
-    title: 'MelekInfo News Portal (English Edition)',
+    title: 'MelekInfo News Portal',
     description:
-      'Headless WordPress news portal with an Astro frontend and an English edition that explains Indonesia to travelers, expats and investors.',
+      'Headless WordPress news portal with an Astro frontend, covering money, tech, travel and everyday life in Indonesia.',
     longDescription:
-      'MelekInfo is a digital publication with an Indonesian edition and an English edition. Editors write in WordPress, which visitors never see; the public site is an Astro server-rendered frontend that pulls articles from the WordPress REST API, caches them and refreshes the cache as soon as an article is saved. The screenshots show the English edition of the news-portal design, running locally against the live content API.',
+      'MelekInfo is a digital news publication about money, tech, travel and everyday life in Indonesia. Editors write in WordPress, which visitors never see; the public site is an Astro server-rendered frontend that pulls articles from the WordPress REST API, caches them and refreshes the cache as soon as an article is saved.',
     technologies: [
       'Astro',
       'TypeScript',
@@ -537,7 +537,7 @@ export const projects: Project[] = [
     gallery: [
       {
         src: '/images/projects/melekinfo/home.jpg',
-        alt: 'MelekInfo English edition home page with headline and most read',
+        alt: 'MelekInfo home page with headline and most read',
         caption: 'Home',
       },
       {
@@ -567,7 +567,7 @@ export const projects: Project[] = [
       },
       {
         src: '/images/projects/melekinfo/about.jpg',
-        alt: 'About us page of the English edition',
+        alt: 'MelekInfo about us page',
         caption: 'About',
       },
       {
@@ -673,24 +673,6 @@ export const projects: Project[] = [
     period: '2024 – 2025',
     kind: 'Undergraduate final project',
     categories: ['ml', 'web'],
-  },
-  {
-    id: 'dpmptsp-website',
-    title: 'DPMPTSP Kabupaten Sumedang Website',
-    description:
-      'Built a new DPMPTSP website in PHP with Laravel during the data analyst assistant placement. The office IT team later studied the work because Laravel was not yet in use there.',
-    longDescription:
-      'During the Data Analyst Assistant role at DPMPTSP Kabupaten Sumedang, I built a new DPMPTSP website in PHP with the Laravel framework. The office IT team later studied this work because Laravel was not yet in use in the team.',
-    technologies: ['PHP', 'Laravel'],
-    achievements: [
-      'Built a new DPMPTSP website in PHP with the Laravel framework.',
-      'The office IT team later studied this work because Laravel was not yet in use in the team.',
-    ],
-    image: '/images/projects/dpmptsp.svg',
-    featured: false,
-    period: 'Sep 2024 – Dec 2024',
-    kind: 'Work project',
-    categories: ['web'],
   },
 ]
 

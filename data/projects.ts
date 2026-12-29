@@ -4,6 +4,14 @@ export interface ProjectGalleryImage {
   caption?: string
 }
 
+export type ProjectCategory = 'ml' | 'data' | 'web'
+
+export const projectCategories: { id: ProjectCategory; label: string }[] = [
+  { id: 'ml', label: 'Machine learning' },
+  { id: 'data', label: 'Data analysis' },
+  { id: 'web', label: 'Web development' },
+]
+
 export interface Project {
   id: string
   title: string
@@ -20,6 +28,7 @@ export interface Project {
   featured: boolean
   period: string
   kind: string
+  categories: ProjectCategory[]
 }
 
 export const projects: Project[] = [
@@ -43,6 +52,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data science project',
+    categories: ['ml'],
   },
   {
     id: 'card-fraud-risk',
@@ -63,6 +73,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Machine learning project',
+    categories: ['ml'],
   },
   {
     id: 'ireland-card-payments',
@@ -88,6 +99,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'ireland-hospital-waits',
@@ -110,6 +122,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'dublin-housing-prices',
@@ -132,6 +145,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'ireland-jobs-pay',
@@ -152,6 +166,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'customer-churn',
@@ -176,6 +191,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD Python',
+    categories: ['data', 'ml'],
   },
   {
     id: 'car-sales',
@@ -195,6 +211,7 @@ export const projects: Project[] = [
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD Python',
+    categories: ['data'],
   },
   {
     id: 'ireland-earnings',
@@ -213,6 +230,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
+    categories: ['data'],
   },
   {
     id: 'dublin-cycling-weather',
@@ -232,6 +250,7 @@ export const projects: Project[] = [
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
+    categories: ['data'],
   },
   {
     id: 'eurostat-internet',
@@ -251,6 +270,7 @@ export const projects: Project[] = [
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
+    categories: ['data'],
   },
   {
     id: 'sibiku-sibi',
@@ -337,6 +357,7 @@ export const projects: Project[] = [
     featured: true,
     period: '2024 – 2025',
     kind: 'Undergraduate final project',
+    categories: ['ml', 'web'],
   },
   {
     id: 'dpmptsp-website',
@@ -354,6 +375,7 @@ export const projects: Project[] = [
     featured: false,
     period: 'Sep 2024 – Dec 2024',
     kind: 'Work project',
+    categories: ['web'],
   },
 ]
 

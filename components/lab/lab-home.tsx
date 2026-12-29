@@ -5,7 +5,12 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Github, Linkedin, Mail, Plus } from 'lucide-react'
 import { profile, news, newsMore } from '@/data/profile'
-import { projects, thesis } from '@/data/projects'
+import {
+  projects,
+  projectCategories,
+  thesis,
+  type ProjectCategory,
+} from '@/data/projects'
 import { experiences, additionalExperience } from '@/data/experience'
 import { education, certifications } from '@/data/education'
 import { skillGroups } from '@/data/skills'
@@ -18,6 +23,12 @@ export function LabHome() {
   const [ready, setReady] = useState(false)
   const [newsOpen, setNewsOpen] = useState(false)
   const [bibOpen, setBibOpen] = useState(false)
+  const [filter, setFilter] = useState<ProjectCategory | 'all'>('all')
+
+  const visibleProjects =
+    filter === 'all'
+      ? projects
+      : projects.filter((project) => project.categories.includes(filter))
 
   useEffect(() => {
     const id = window.setTimeout(() => setReady(true), 20)
@@ -116,7 +127,32 @@ export function LabHome() {
           Projects
         </h2>
         <div className="lab-pubs">
-          {projects.map((project) => (
+          <div
+            className="lab-filter"
+            role="group"
+            aria-label="Filter projects by type"
+          >
+            {[{ id: 'all' as const, label: 'All' }, ...projectCategories].map(
+              (item) => {
+                const count =
+                  item.id === 'all'
+                    ? projects.length
+                    : projects.filter((p) => p.categories.includes(item.id))
+                        .length
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    aria-pressed={filter === item.id}
+                    onClick={() => setFilter(item.id)}
+                  >
+                    {item.label} <span>{count}</span>
+                  </button>
+                )
+              },
+            )}
+          </div>
+          {visibleProjects.map((project) => (
             <article className="lab-pub" key={project.id}>
               <div className="lab-th">
                 <Image

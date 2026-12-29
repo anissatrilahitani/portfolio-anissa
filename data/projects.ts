@@ -273,6 +273,88 @@ export const projects: Project[] = [
     categories: ['data'],
   },
   {
+    id: 'radarunaim-erapor',
+    title: "RA Daarun Na'im School Website and E-Report System",
+    description:
+      "School website, online new-student registration and digital report card system for RA Daarun Na'im Ambon, a kindergarten in Maluku.",
+    longDescription:
+      "Team project for RA Daarun Na'im Ambon. The public site introduces the school and takes new-student registrations (SPMB) online. Behind a login, admins manage students, teachers, classes and semesters, teachers record weekly assessments and teaching modules, and report cards are generated, validated, archived and printed. Parents can look up their child's report online. Student and teacher names in the screenshots are blurred for privacy.",
+    technologies: [
+      'Next.js',
+      'React.js',
+      'Ant Design',
+      'NestJS',
+      'Prisma',
+      'PostgreSQL',
+      'Docker',
+    ],
+    achievements: [
+      'Worked as a fullstack developer in a team of five on a NestJS and Prisma API with a PostgreSQL database and a Next.js 14 frontend.',
+      'Covered two signed-in roles: admins manage students, teachers, classes, semesters and learning goals; teachers enter weekly assessments, teaching modules and report cards.',
+      'Delivered online new-student registration (SPMB): a five-step form for parents, a status check by registration number, and an admin review queue that turns accepted applicants into students.',
+      'Supported a daily classroom-tidiness report where teachers upload photo evidence and admins verify it each week.',
+      'Ran the stack with Docker Compose for development and production, behind an nginx reverse proxy.',
+    ],
+    image: '/images/projects/radarunaim/home.jpg',
+    gallery: [
+      {
+        src: '/images/projects/radarunaim/home.jpg',
+        alt: "RA Daarun Na'im home page hero",
+        caption: 'Home page',
+      },
+      {
+        src: '/images/projects/radarunaim/about.jpg',
+        alt: "RA Daarun Na'im about section",
+        caption: 'About the school',
+      },
+      {
+        src: '/images/projects/radarunaim/programs.jpg',
+        alt: "RA Daarun Na'im programme cards",
+        caption: 'Programmes',
+      },
+      {
+        src: '/images/projects/radarunaim/registration.jpg',
+        alt: 'Online new-student registration form, step one',
+        caption: 'Online registration (SPMB)',
+      },
+      {
+        src: '/images/projects/radarunaim/login.jpg',
+        alt: 'Staff and teacher login page',
+        caption: 'Staff login',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-registrations.jpg',
+        alt: 'Admin review queue for new-student registrations',
+        caption: 'Admin: registration review',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-students.jpg',
+        alt: 'Admin student list with names blurred',
+        caption: 'Admin: students (names blurred)',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-tidiness.jpg',
+        alt: 'Admin classroom tidiness report with teacher names blurred',
+        caption: 'Admin: classroom tidiness report',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-learning-goals.jpg',
+        alt: 'Admin learning goals table by week',
+        caption: 'Admin: learning goals',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-archive.jpg',
+        alt: 'Admin report card archive grouped by semester',
+        caption: 'Admin: report card archive',
+      },
+    ],
+    liveUrl: 'https://radarunaim.com',
+    featured: true,
+    period: '2024 – 2026',
+    kind: 'Web project · Team',
+    categories: ['web'],
+  },
+  {
     id: 'sibiku-sibi',
     title: 'SIBI Sign Language Learning Application',
     description:

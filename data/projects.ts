@@ -378,6 +378,84 @@ export const projects: Project[] = [
     categories: ['web'],
   },
   {
+    id: 'melekinfo-portal',
+    title: 'MelekInfo News Portal',
+    description:
+      'Headless WordPress news portal with an Astro frontend, covering money, tech, travel and everyday life in Indonesia.',
+    longDescription:
+      'MelekInfo is a digital news publication about money, tech, travel and everyday life in Indonesia. Editors write in WordPress, which visitors never see; the public site is an Astro server-rendered frontend that pulls articles from the WordPress REST API, caches them and refreshes the cache as soon as an article is saved.',
+    technologies: [
+      'Astro',
+      'TypeScript',
+      'Tailwind CSS',
+      'WordPress',
+      'PHP',
+      'Docker',
+    ],
+    achievements: [
+      'Built a headless setup: WordPress and MariaDB as the CMS, and an Astro 7 SSR frontend with Tailwind 4 that fetches articles server-side and keeps them in an in-memory cache.',
+      'Wrote a WordPress mu-plugin that revalidates the frontend cache on save, opens drafts through signed one-hour preview links, redirects public WordPress pages and turns off XML-RPC and comments.',
+      'Served an English edition from the same routes under /en/ through middleware rewrites, with its own categories and about, contact and legal pages.',
+      'Sanitised article HTML (scripts removed, embeds limited to YouTube, Vimeo, Instagram, X, TikTok and Spotify) and inserted ad slots and related-article links between paragraphs.',
+      'Added reader features: table of contents, text size, listen aloud, saved articles, search, dark mode and share buttons.',
+      'Handled SEO with structured data, a Google News sitemap, RSS and noindex rules for thin pages, and deployed with Docker Compose and Caddy on a small VPS.',
+    ],
+    image: '/images/projects/melekinfo/home.jpg',
+    gallery: [
+      {
+        src: '/images/projects/melekinfo/home.jpg',
+        alt: 'MelekInfo home page with headline and most read',
+        caption: 'Home',
+      },
+      {
+        src: '/images/projects/melekinfo/home-latest.jpg',
+        alt: 'Home page article grid and latest stories',
+        caption: 'Latest stories',
+      },
+      {
+        src: '/images/projects/melekinfo/article.jpg',
+        alt: 'Article page with byline, share buttons and contents',
+        caption: 'Article',
+      },
+      {
+        src: '/images/projects/melekinfo/article-body.jpg',
+        alt: 'Article body with editor picks sidebar',
+        caption: 'Article body',
+      },
+      {
+        src: '/images/projects/melekinfo/category.jpg',
+        alt: 'Travel category page',
+        caption: 'Category',
+      },
+      {
+        src: '/images/projects/melekinfo/search.jpg',
+        alt: 'Search results for visa',
+        caption: 'Search',
+      },
+      {
+        src: '/images/projects/melekinfo/about.jpg',
+        alt: 'MelekInfo about us page',
+        caption: 'About',
+      },
+      {
+        src: '/images/projects/melekinfo/home-mobile.jpg',
+        alt: 'Home page on a phone',
+        caption: 'Home (mobile)',
+      },
+      {
+        src: '/images/projects/melekinfo/article-mobile.jpg',
+        alt: 'Article page on a phone',
+        caption: 'Article (mobile)',
+      },
+    ],
+    liveUrl: 'https://melekinfo.com/en/',
+    github: 'https://github.com/anissatrilahitani/Melekinfo',
+    featured: true,
+    period: 'Nov – Dec 2026',
+    kind: 'Web project',
+    categories: ['web'],
+  },
+  {
     id: 'kinetra-workshop',
     title: 'Kinetra Workshop Management SaaS',
     description:
@@ -531,83 +609,6 @@ export const projects: Project[] = [
     featured: true,
     period: '2026 – present',
     kind: 'Web project · In progress',
-    categories: ['web'],
-  },
-  {
-    id: 'melekinfo-portal',
-    title: 'MelekInfo News Portal',
-    description:
-      'Headless WordPress news portal with an Astro frontend, covering money, tech, travel and everyday life in Indonesia.',
-    longDescription:
-      'MelekInfo is a digital news publication about money, tech, travel and everyday life in Indonesia. Editors write in WordPress, which visitors never see; the public site is an Astro server-rendered frontend that pulls articles from the WordPress REST API, caches them and refreshes the cache as soon as an article is saved.',
-    technologies: [
-      'Astro',
-      'TypeScript',
-      'Tailwind CSS',
-      'WordPress',
-      'PHP',
-      'Docker',
-    ],
-    achievements: [
-      'Built a headless setup: WordPress and MariaDB as the CMS, and an Astro 7 SSR frontend with Tailwind 4 that fetches articles server-side and keeps them in an in-memory cache.',
-      'Wrote a WordPress mu-plugin that revalidates the frontend cache on save, opens drafts through signed one-hour preview links, redirects public WordPress pages and turns off XML-RPC and comments.',
-      'Served an English edition from the same routes under /en/ through middleware rewrites, with its own categories and about, contact and legal pages.',
-      'Sanitised article HTML (scripts removed, embeds limited to YouTube, Vimeo, Instagram, X, TikTok and Spotify) and inserted ad slots and related-article links between paragraphs.',
-      'Added reader features: table of contents, text size, listen aloud, saved articles, search, dark mode and share buttons.',
-      'Handled SEO with structured data, a Google News sitemap, RSS and noindex rules for thin pages, and deployed with Docker Compose and Caddy on a small VPS.',
-    ],
-    image: '/images/projects/melekinfo/home.jpg',
-    gallery: [
-      {
-        src: '/images/projects/melekinfo/home.jpg',
-        alt: 'MelekInfo home page with headline and most read',
-        caption: 'Home',
-      },
-      {
-        src: '/images/projects/melekinfo/home-latest.jpg',
-        alt: 'Home page article grid and latest stories',
-        caption: 'Latest stories',
-      },
-      {
-        src: '/images/projects/melekinfo/article.jpg',
-        alt: 'Article page with byline, share buttons and contents',
-        caption: 'Article',
-      },
-      {
-        src: '/images/projects/melekinfo/article-body.jpg',
-        alt: 'Article body with editor picks sidebar',
-        caption: 'Article body',
-      },
-      {
-        src: '/images/projects/melekinfo/category.jpg',
-        alt: 'Travel category page',
-        caption: 'Category',
-      },
-      {
-        src: '/images/projects/melekinfo/search.jpg',
-        alt: 'Search results for visa',
-        caption: 'Search',
-      },
-      {
-        src: '/images/projects/melekinfo/about.jpg',
-        alt: 'MelekInfo about us page',
-        caption: 'About',
-      },
-      {
-        src: '/images/projects/melekinfo/home-mobile.jpg',
-        alt: 'Home page on a phone',
-        caption: 'Home (mobile)',
-      },
-      {
-        src: '/images/projects/melekinfo/article-mobile.jpg',
-        alt: 'Article page on a phone',
-        caption: 'Article (mobile)',
-      },
-    ],
-    github: 'https://github.com/anissatrilahitani/Melekinfo',
-    featured: true,
-    period: 'Nov – Dec 2026',
-    kind: 'Web project',
     categories: ['web'],
   },
   {

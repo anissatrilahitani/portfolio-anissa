@@ -511,6 +511,82 @@ export const projects: Project[] = [
     categories: ['web'],
   },
   {
+    id: 'melekinfo-portal',
+    title: 'MelekInfo News Portal (English Edition)',
+    description:
+      'Headless WordPress news portal with an Astro frontend and an English edition that explains Indonesia to travelers, expats and investors.',
+    longDescription:
+      'MelekInfo is a digital publication with an Indonesian edition and an English edition. Editors write in WordPress, which visitors never see; the public site is an Astro server-rendered frontend that pulls articles from the WordPress REST API, caches them and refreshes the cache as soon as an article is saved. The screenshots show the English edition of the news-portal design, running locally against the live content API.',
+    technologies: [
+      'Astro',
+      'TypeScript',
+      'Tailwind CSS',
+      'WordPress',
+      'PHP',
+      'Docker',
+    ],
+    achievements: [
+      'Built a headless setup: WordPress and MariaDB as the CMS, and an Astro 7 SSR frontend with Tailwind 4 that fetches articles server-side and keeps them in an in-memory cache.',
+      'Wrote a WordPress mu-plugin that revalidates the frontend cache on save, opens drafts through signed one-hour preview links, redirects public WordPress pages and turns off XML-RPC and comments.',
+      'Served an English edition from the same routes under /en/ through middleware rewrites, with its own categories and about, contact and legal pages.',
+      'Sanitised article HTML (scripts removed, embeds limited to YouTube, Vimeo, Instagram, X, TikTok and Spotify) and inserted ad slots and related-article links between paragraphs.',
+      'Added reader features: table of contents, text size, listen aloud, saved articles, search, dark mode and share buttons.',
+      'Handled SEO with structured data, a Google News sitemap, RSS and noindex rules for thin pages, and deployed with Docker Compose and Caddy on a small VPS.',
+    ],
+    image: '/images/projects/melekinfo/home.jpg',
+    gallery: [
+      {
+        src: '/images/projects/melekinfo/home.jpg',
+        alt: 'MelekInfo English edition home page with headline and most read',
+        caption: 'Home',
+      },
+      {
+        src: '/images/projects/melekinfo/home-latest.jpg',
+        alt: 'Home page article grid and latest stories',
+        caption: 'Latest stories',
+      },
+      {
+        src: '/images/projects/melekinfo/article.jpg',
+        alt: 'Article page with byline, share buttons and contents',
+        caption: 'Article',
+      },
+      {
+        src: '/images/projects/melekinfo/article-body.jpg',
+        alt: 'Article body with editor picks sidebar',
+        caption: 'Article body',
+      },
+      {
+        src: '/images/projects/melekinfo/category.jpg',
+        alt: 'Travel category page',
+        caption: 'Category',
+      },
+      {
+        src: '/images/projects/melekinfo/search.jpg',
+        alt: 'Search results for visa',
+        caption: 'Search',
+      },
+      {
+        src: '/images/projects/melekinfo/about.jpg',
+        alt: 'About us page of the English edition',
+        caption: 'About',
+      },
+      {
+        src: '/images/projects/melekinfo/home-mobile.jpg',
+        alt: 'Home page on a phone',
+        caption: 'Home (mobile)',
+      },
+      {
+        src: '/images/projects/melekinfo/article-mobile.jpg',
+        alt: 'Article page on a phone',
+        caption: 'Article (mobile)',
+      },
+    ],
+    featured: true,
+    period: 'Nov – Dec 2026',
+    kind: 'Web project',
+    categories: ['web'],
+  },
+  {
     id: 'sibiku-sibi',
     title: 'SIBI Sign Language Learning Application',
     description:

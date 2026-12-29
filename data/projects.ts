@@ -438,6 +438,78 @@ export const projects: Project[] = [
     categories: ['web'],
   },
   {
+    id: 'cukupi-finance',
+    title: 'Cukupi Personal Finance App',
+    description:
+      'Personal finance web app in Indonesian that tells you how much is safe to spend each day until the next payday, with budgets, bills, debts, savings goals and investments.',
+    longDescription:
+      'Cukupi helps people make their money last until the end of the month. It records income and spending, splits a budget across categories from payday to payday and turns what is left into a safe daily amount. It also tracks bills and subscriptions, debts and arisan groups, savings goals and an investment portfolio. The web app works on desktop with a sidebar and on phones with a bottom tab bar. This is the frontend only, running on sample data; the API, admin panel and mobile app are planned.',
+    technologies: ['Next.js', 'React.js', 'TypeScript', 'Tailwind CSS'],
+    achievements: [
+      'Built the web app with Next.js 16 App Router, React 19, TypeScript and Tailwind 4, with a landing page, sign-in, onboarding and 12 app screens.',
+      'Designed the budget logic: each category runs from payday to payday, leftover money can roll into the next period, and the remaining total is divided into a safe amount to spend per day.',
+      'Organised the code by feature (transactions, budgets, goals, investments and more), each with its own types, pure calculation helpers and a single api.ts data entry point, so switching from sample data to the real API touches one file per feature.',
+      'Made every screen responsive: a sidebar layout on desktop and a bottom tab bar with a quick-add button on phones, plus light and dark themes from shared design tokens.',
+    ],
+    image: '/images/projects/cukupi/overview.jpg',
+    gallery: [
+      {
+        src: '/images/projects/cukupi/overview.jpg',
+        alt: 'Cukupi overview with balance, income, spending and insights',
+        caption: 'Overview',
+      },
+      {
+        src: '/images/projects/cukupi/landing.jpg',
+        alt: 'Cukupi landing page hero',
+        caption: 'Landing page',
+      },
+      {
+        src: '/images/projects/cukupi/landing-features.jpg',
+        alt: 'Cukupi feature section on the landing page',
+        caption: 'Features',
+      },
+      {
+        src: '/images/projects/cukupi/transactions.jpg',
+        alt: 'Transaction list with spending by category',
+        caption: 'Transactions',
+      },
+      {
+        src: '/images/projects/cukupi/budget.jpg',
+        alt: 'Budget by category with safe daily spending amount',
+        caption: 'Budget',
+      },
+      {
+        src: '/images/projects/cukupi/bills.jpg',
+        alt: 'Upcoming bills with calendar',
+        caption: 'Bills and subscriptions',
+      },
+      {
+        src: '/images/projects/cukupi/savings-goals.jpg',
+        alt: 'Savings goals with progress and deposit plan',
+        caption: 'Savings goals',
+      },
+      {
+        src: '/images/projects/cukupi/investments.jpg',
+        alt: 'Investment portfolio with allocation',
+        caption: 'Investments',
+      },
+      {
+        src: '/images/projects/cukupi/overview-mobile.jpg',
+        alt: 'Cukupi overview on a phone',
+        caption: 'Overview (mobile)',
+      },
+      {
+        src: '/images/projects/cukupi/budget-mobile.jpg',
+        alt: 'Cukupi budget on a phone',
+        caption: 'Budget (mobile)',
+      },
+    ],
+    featured: true,
+    period: '2026 – present',
+    kind: 'Web project · In progress',
+    categories: ['web'],
+  },
+  {
     id: 'sibiku-sibi',
     title: 'SIBI Sign Language Learning Application',
     description:

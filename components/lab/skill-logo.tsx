@@ -26,15 +26,22 @@ const logos: Record<string, string> = {
   'Tableau Public': tableau,
   Laravel: devicon('laravel'),
   'React.js': devicon('react'),
+  'Next.js': devicon('nextjs'),
   NestJS: devicon('nestjs'),
+  'Express.js': devicon('express'),
+  Gin: simpleIcon('gin'),
   Flask: devicon('flask'),
   FastAPI: devicon('fastapi'),
   MongoDB: devicon('mongodb'),
+  PostgreSQL: devicon('postgresql'),
+  MySQL: devicon('mysql'),
+  Redis: devicon('redis'),
   'scikit-learn': devicon('scikitlearn'),
   PyTorch: devicon('pytorch'),
   OpenCV: devicon('opencv'),
   'TensorFlow Lite': devicon('tensorflow'),
   'Google Colab': simpleIcon('googlecolab'),
+  Docker: devicon('docker'),
 }
 
 export function SkillLogo({ name }: { name: string }) {

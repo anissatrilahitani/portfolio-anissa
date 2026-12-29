@@ -37,7 +37,20 @@ export const skillGroups = [
   },
   {
     name: 'Web and databases',
-    items: ['Laravel', 'React.js', 'NestJS', 'Flask', 'FastAPI', 'MongoDB'],
+    items: [
+      'Laravel',
+      'React.js',
+      'Next.js',
+      'NestJS',
+      'Express.js',
+      'Gin',
+      'Flask',
+      'FastAPI',
+      'MongoDB',
+      'PostgreSQL',
+      'MySQL',
+      'Redis',
+    ],
   },
   {
     name: 'Machine learning',
@@ -45,7 +58,14 @@ export const skillGroups = [
   },
   {
     name: 'Tools',
-    items: ['Tableau Public', 'Google Colab', 'Microsoft Word', 'Excel', 'PowerPoint'],
+    items: [
+      'Docker',
+      'Tableau Public',
+      'Google Colab',
+      'Microsoft Word',
+      'Excel',
+      'PowerPoint',
+    ],
   },
 ]
 

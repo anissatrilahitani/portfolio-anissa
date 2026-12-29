@@ -504,6 +504,7 @@ export const projects: Project[] = [
         caption: 'Budget (mobile)',
       },
     ],
+    github: 'https://github.com/anissatrilahitani/cukupi',
     featured: true,
     period: '2026 – present',
     kind: 'Web project · In progress',

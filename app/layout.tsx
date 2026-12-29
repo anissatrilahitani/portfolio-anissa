@@ -5,7 +5,7 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'Anissa Tri Lahitani | Data & Computational Science',
   description:
-    'MSc student in Data & Computational Science at University College Dublin. Python, R, machine learning, and web applications.',
+    'MSc student in Data & Computational Science at University College Dublin. Python, R, SQL, Tableau, and machine learning projects on Irish public data.',
   metadataBase: new URL('https://anissatrilahitani.com'),
   applicationName: 'Anissa Tri Lahitani Portfolio',
   authors: [{ name: 'Anissa Tri Lahitani' }],

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Used car sales analysis">
+  <rect width="320" height="200" fill="#EEF6FB"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <circle cx="78" cy="118" r="6" fill="#C2316A"/>
+  <circle cx="112" cy="96" r="6" fill="#1B2A41"/>
+  <circle cx="148" cy="108" r="6" fill="#C2316A"/>
+  <circle cx="184" cy="78" r="6" fill="#1B2A41"/>
+  <circle cx="220" cy="88" r="6" fill="#C2316A"/>
+  <circle cx="256" cy="64" r="6" fill="#1B2A41"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Car sales · 50,000 records</text>
+</svg>

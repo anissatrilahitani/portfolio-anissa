@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Ireland card payments and fraud">
+  <rect width="320" height="200" fill="#EEF3FB"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <path d="M48 120 L 88 108 L 128 116 L 168 84 L 208 92 L 248 70 L 288 78" fill="none" stroke="#1B2A41" stroke-width="4"/>
+  <circle cx="248" cy="70" r="5" fill="#C2316A"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Household card spend · €9.54bn</text>
+</svg>

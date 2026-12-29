@@ -41,10 +41,11 @@ export function LabHome() {
               .
             </p>
             <p>
-              I work with <b>Python, R, SQL and Excel</b>, and I have built web
-              applications in PHP/Laravel and a YOLOv8 sign-language learning
-              system. My bachelor&apos;s degree is in Informatics Engineering
-              from{' '}
+              I analyse Irish public data in <b>Python, R, SQL and Tableau</b>,
+              including house prices, hospital waiting lists, card payments and
+              electricity demand. I have also built a card-fraud review model
+              and a YOLOv8 sign-language learning system. My bachelor&apos;s
+              degree is in Informatics Engineering from{' '}
               <a className="hl" href="https://uinsgd.ac.id">
                 UIN Sunan Gunung Djati Bandung
               </a>
@@ -141,6 +142,16 @@ export function LabHome() {
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noreferrer">
                       Demo
+                    </a>
+                  )}
+                  {project.extraUrl && (
+                    <a href={project.extraUrl} target="_blank" rel="noreferrer">
+                      {project.extraLabel ?? 'More'}
+                    </a>
+                  )}
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noreferrer">
+                      Code
                     </a>
                   )}
                 </div>

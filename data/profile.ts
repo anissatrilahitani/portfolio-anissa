@@ -10,13 +10,17 @@ export const profile = {
   headline:
     'MSc student in Data & Computational Science at University College Dublin',
   summary:
-    'MSc student in Data & Computational Science at University College Dublin, with a Bachelor of Informatics Engineering. I work with Python, R, SQL and Excel, and I have built web applications in PHP/Laravel and a YOLOv8 sign-language learning system. I am looking for a graduate, internship or junior role in data, software or related technology work.',
+    'MSc student in Data & Computational Science at University College Dublin, with a Bachelor of Informatics Engineering. I analyse Irish public data in Python, R, SQL and Tableau, and I have built a card-fraud review model and a day-ahead electricity demand forecast. I am looking for a graduate, internship or junior role in data, software or related technology work.',
 }
 
 export const news = [
   {
+    date: 'Dec 2026',
+    text: 'Published portfolio projects on Dublin house prices, hospital waiting lists, card payments, card-fraud risk and Ireland electricity demand.',
+  },
+  {
     date: 'Autumn 2026',
-    text: 'Completed coursework projects on customer churn and Ireland earnings at University College Dublin.',
+    text: 'Completed UCD coursework in R and Python, including Eurostat internet use, Dublin cycling and weather, car sales, customer churn and Ireland earnings.',
   },
   {
     date: '2026',

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dublin cycling and weather analysis">
+  <rect width="320" height="200" fill="#EAF6EA"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <path d="M48 140 C 90 132, 110 96, 150 88 S 210 120, 250 78 S 280 70, 292 66" fill="none" stroke="#1B2A41" stroke-width="4"/>
+  <rect x="70" y="118" width="10" height="26" fill="#7BA7D9"/>
+  <rect x="120" y="108" width="10" height="36" fill="#7BA7D9"/>
+  <rect x="190" y="124" width="10" height="20" fill="#7BA7D9"/>
+  <rect x="240" y="112" width="10" height="32" fill="#7BA7D9"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Dublin cycling · 2025 hourly counts</text>
+</svg>

@@ -15,12 +15,243 @@ export interface Project {
   gallery?: ProjectGalleryImage[]
   github?: string
   liveUrl?: string
+  extraUrl?: string
+  extraLabel?: string
   featured: boolean
   period: string
   kind: string
 }
 
 export const projects: Project[] = [
+  {
+    id: 'ireland-electricity-demand',
+    title: 'Ireland Electricity Demand Forecast',
+    description:
+      'Day-ahead forecast of hourly electricity demand in Ireland. Gradient boosting cut test error by 23.5% against last week, with a review rule for evening peaks.',
+    longDescription:
+      'Portfolio project for energy and operations roles. I downloaded EirGrid Republic of Ireland system demand and Dublin Airport weather, cleaned the series in DuckDB, and built a day-ahead feature set that uses only earlier demand and yesterday’s weather. Gradient boosting was chosen on July and August 2026 and tested on September to November 2026. The model is useful against last week, but it sat below actual demand in 64.8% of test hours, so the page treats the forecast as a planning input rather than a capacity ceiling.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'scikit-learn', 'FastAPI'],
+    achievements: [
+      'Built an hourly demand series from 1 December 2023 to 30 November 2026, including UTC timestamps and clock-change days.',
+      'Compared same-hour-yesterday, same-hour-last-week, their average, and histogram gradient boosting.',
+      'On the later test period, gradient boosting had MAE 106.01 MW and MAPE 2.46%, against 138.63 MW and 3.19% for last week.',
+      'Flagged the remaining risk: evening-peak bias of −58.6 MW, and under-forecasts in 71.1% of 17:00–19:00 hours.',
+      'Served the evaluation page and forecast outputs from a small FastAPI app.',
+    ],
+    image: '/images/projects/electricity.svg',
+    github: 'https://github.com/anissatrilahitani/ireland-electricity-demand',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data science project',
+  },
+  {
+    id: 'card-fraud-risk',
+    title: 'Card Transaction Risk Review',
+    description:
+      'Fraud score and hold threshold for card payments. On the test period the rule caught 51 of 75 frauds and cut expected cost from €7,729 to €3,338.',
+    longDescription:
+      'Machine learning portfolio project for payments and fraud-risk roles. I trained models on the public ULB credit-card fraud extract, calibrated them on a later validation period, and chose a hold threshold from review cost and missed-fraud loss. The selected model is logistic regression with a threshold of 0.66. A hold means review, not a finding of fraud. The exercise uses a 2013 public extract and is not a production system for an Irish bank.',
+    technologies: ['Python', 'scikit-learn', 'FastAPI', 'SHAP'],
+    achievements: [
+      'Split 284,807 transactions in time order and trained a baseline, logistic regression, and gradient boosting.',
+      'Chose the hold threshold on validation by lowest expected cost, using €6 for a held legitimate payment and the transaction amount for a missed fraud.',
+      'On 56,962 later test transactions, precision was 89.5% and recall was 68.0%, with 6 legitimate payments held.',
+      'Explained the selected model with SHAP and served scores from FastAPI.',
+    ],
+    image: '/images/projects/fraud.svg',
+    github: 'https://github.com/anissatrilahitani/card-fraud-risk',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Machine learning project',
+  },
+  {
+    id: 'ireland-card-payments',
+    title: 'Ireland Card Payments and Fraud Monitor',
+    description:
+      'Central Bank card spending and fraud analysis. October 2026 household card spend was €9.54 billion, and 2025 card-payment fraud was €51.01 million.',
+    longDescription:
+      'Data analyst portfolio project on household card spending and payment fraud in Ireland. I cleaned Central Bank of Ireland files in SQL, checked the totals against the published headlines, and built two Tableau Public dashboards. Monthly household card totals and annual payment-service-provider fraud totals come from different populations, so the dashboards keep those series apart.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Tableau'],
+    achievements: [
+      'Matched the Central Bank headline: Irish households spent €9.54 billion on personal cards in October 2026, 3.19% lower than a year earlier.',
+      'Groceries and perishables were the largest merchant category, at €1.88 billion.',
+      'In 2025, Irish resident payment service providers reported €51.01 million of card-payment fraud, a rate of 0.027% of card payment value.',
+      'Published separate dashboards for household card spending and payment fraud.',
+    ],
+    image: '/images/projects/cards.svg',
+    github: 'https://github.com/anissatrilahitani/ireland-card-payments',
+    liveUrl:
+      'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/IrelandCardPaymentsandFraudMonitor/IrelandHouseholdCardSpending',
+    extraUrl:
+      'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/IrelandCardPaymentsandFraudMonitor/IrelandPaymentFraudMonitor',
+    extraLabel: 'Fraud dashboard',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data analyst project',
+  },
+  {
+    id: 'ireland-hospital-waits',
+    title: 'Ireland Hospital Waiting List Monitor',
+    description:
+      'NTPF waiting-list analysis. On 26 November 2026, 700,603 entries were waiting for a first outpatient consultation, and 124,092 had already waited 12 months or more.',
+    longDescription:
+      'Data analyst portfolio project on public hospital waiting lists in Ireland. I cleaned National Treatment Purchase Fund open data in SQL, checked national totals against the published NTPF headlines, and published a Tableau Public dashboard. Waiting-list entries are monthly snapshots, not unique patients.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Tableau'],
+    achievements: [
+      'Matched the NTPF headlines on 26 November 2026: 700,603 outpatient entries and 116,152 inpatient or day-case entries.',
+      'The outpatient list rose 12.3% from November 2025.',
+      '124,092 outpatient entries had already waited 12 months or more.',
+      'Published charts for the national lists over time, long waits by specialty, and the largest hospital outpatient lists.',
+    ],
+    image: '/images/projects/hospitals.svg',
+    github: 'https://github.com/anissatrilahitani/ireland-hospital-waits',
+    liveUrl:
+      'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/IrelandHospitalWaitingListMonitor/IrelandHospitalWaitingListMonitor',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data analyst project',
+  },
+  {
+    id: 'dublin-housing-prices',
+    title: 'Dublin House Price Monitor',
+    description:
+      'Property Price Register analysis for County Dublin. For the 12 months to September 2026, the VAT-inclusive median was €500,000 on 18,572 sales.',
+    longDescription:
+      'Data analyst portfolio project on residential sale prices in County Dublin. I cleaned the official Property Price Register in SQL, used the median rather than the average, and checked the result against Central Statistics Office figures. The headline comparison uses VAT-inclusive prices, because many new-home sales are filed exclusive of VAT and CSO new-home prices include VAT.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Tableau'],
+    achievements: [
+      'For the 12 months to September 2026, the VAT-inclusive median for 18,572 Dublin sales was €500,000, matching CSO table HPM07.',
+      'Among areas with at least 30 sales, Blackrock (A94) was €840,000 and Balbriggan (K32) was €323,000.',
+      'Kept full-market sales of at least €10,000, because a small number of extreme filings would pull the average away from a typical purchase.',
+      'Prepared Tableau charts for the Dublin median by year, Dublin versus the rest of Ireland, Eircode areas, and new versus second-hand prices.',
+    ],
+    image: '/images/projects/housing.svg',
+    github: 'https://github.com/anissatrilahitani/dublin-housing-prices',
+    liveUrl:
+      'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/DublinHousePriceMonitor/DublinHousePriceMonitor',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data analyst project',
+  },
+  {
+    id: 'ireland-jobs-pay',
+    title: 'Ireland Jobs and Pay Monitor',
+    description:
+      'Interactive CSO monitor of employment and real weekly pay. A sector is lagging when jobs are above the 2019Q4 level and real weekly pay is still below it.',
+    longDescription:
+      'Interactive case study on the Irish labour market after 2019. The monitor uses CSO employment, weekly earnings and the consumer price index. Real weekly pay is average weekly earnings restated in 2019Q4 euro. The page loads a saved extract, then refreshes from the CSO API when the local server is running.',
+    technologies: ['JavaScript', 'Python', 'CSO API'],
+    achievements: [
+      'Compared 16 NACE sectors with the 2019Q4 baseline for employment and real weekly pay.',
+      'Recalculated the lagging list from the latest CSO release, so it can change when new figures arrive.',
+      'Showed national employment, weekly earnings, sector detail, a trend since 2008, and a sortable table.',
+      'Kept a saved extract on screen if CSO cannot be reached.',
+    ],
+    image: '/images/projects/jobs.svg',
+    github: 'https://github.com/anissatrilahitani/ireland-jobs-pay',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data analyst project',
+  },
+  {
+    id: 'customer-churn',
+    title: 'Customer Churn Analysis',
+    description:
+      'STAT40800 final assignment: explored churn for 1,400 telecom customers with statistical tests, logistic regression, Random Forest, and clustering.',
+    longDescription:
+      'Final assignment for STAT40800 Data Programming with Python at University College Dublin. Combined telecom customer data for 1,400 customers and explored churn patterns with pandas, Matplotlib and Seaborn. Used t-tests, a chi-square test, logistic regression and a Random Forest classifier to study and predict churn. Applied k-means and Ward clustering to group customers; tenure and contract type were the clearest patterns linked to churn.',
+    technologies: [
+      'Python',
+      'pandas',
+      'Matplotlib',
+      'Seaborn',
+      'scikit-learn',
+    ],
+    achievements: [
+      'Combined telecom customer data for 1,400 customers and explored churn patterns with pandas, Matplotlib and Seaborn.',
+      'Used t-tests, a chi-square test, logistic regression and a Random Forest classifier to study and predict churn.',
+      'Applied k-means and Ward clustering to group customers; tenure and contract type were the clearest patterns linked to churn.',
+    ],
+    image: '/images/projects/churn.svg',
+    featured: true,
+    period: 'Autumn 2026',
+    kind: 'Academic project · UCD Python',
+  },
+  {
+    id: 'car-sales',
+    title: 'Used Car Sales Analysis',
+    description:
+      'STAT40800 midterm: summarised 50,000 used-car records. Ford was the most common make, and petrol cars were 51.0% of the table.',
+    longDescription:
+      'Midterm assignment for STAT40800 Data Programming with Python at University College Dublin. I loaded 50,000 car records with 7 columns, covering makes, models, fuel type, year, mileage and sale price. The work used pandas summaries and charts for price, mileage and engine size.',
+    technologies: ['Python', 'pandas', 'Matplotlib'],
+    achievements: [
+      'Loaded 50,000 records and checked the make, fuel, year, mileage and price fields.',
+      'Ford accounted for 14,959 cars (29.92%), just ahead of VW at 14,913.',
+      'Petrol cars were 50.98% of the table, diesel 26.54%, and hybrid 22.49%.',
+      'The median sale price was about 7,972, while a few high prices pulled the mean to about 13,829. The dearest car was a 2022 petrol BMW M5 at 168,081.',
+    ],
+    image: '/images/projects/cars.svg',
+    featured: false,
+    period: 'Autumn 2026',
+    kind: 'Academic project · UCD Python',
+  },
+  {
+    id: 'ireland-earnings',
+    title: 'Ireland Earnings and Employment Analysis',
+    description:
+      'STAT30340 final project: analysed CSO Ireland earnings, hours and employment for 17 sectors from 2008 to 2025 in R.',
+    longDescription:
+      'Final project for STAT30340 Data Programming with R at University College Dublin. Analysed CSO Ireland data on earnings, hours and employment for 17 sectors from 2008 to 2025, using dplyr, ggplot2 and purrr. Used the ggridges package to compare earnings-growth distributions across sectors and time periods. Wrote an R function and S3 methods to estimate annual growth rates, confidence intervals and doubling times by sector.',
+    technologies: ['R', 'dplyr', 'ggplot2', 'purrr', 'ggridges'],
+    achievements: [
+      'Analysed CSO Ireland data on earnings, hours and employment for 17 sectors from 2008 to 2025, using dplyr, ggplot2 and purrr.',
+      'Used the ggridges package to compare earnings-growth distributions across sectors and time periods.',
+      'Wrote an R function and S3 methods to estimate annual growth rates, confidence intervals and doubling times by sector.',
+    ],
+    image: '/images/projects/earnings.svg',
+    featured: true,
+    period: 'Autumn 2026',
+    kind: 'Academic project · UCD R',
+  },
+  {
+    id: 'dublin-cycling-weather',
+    title: 'Dublin Cycling and Weather Analysis',
+    description:
+      'STAT30340 Assignment 2: joined 2025 Dublin bicycle counts with Phoenix Park weather. Wet days had fewer bikes, warmer days had more, and weekday traffic peaked at 08:00.',
+    longDescription:
+      'Assignment 2 for STAT30340 Data Programming with R at University College Dublin. I joined Dublin City Council hourly bicycle counts with Met Éireann Phoenix Park weather for every hour of 2025. The weather file is in UTC and the counters use Irish local time, so the join matches the actual moment, including the clock changes on 30 March and 26 October. The cycling results use the Griffith Avenue counter.',
+    technologies: ['R', 'dplyr', 'ggplot2', 'lubridate', 'readr'],
+    achievements: [
+      'Built one hourly table for 2025 and matched every cycle hour to a weather hour.',
+      'On Griffith Avenue, wet days had fewer bicycles than dry days, and warmer days had more.',
+      'Weekday traffic peaked at 08:00, with a second rise in the afternoon. Weekend traffic was lower and spread around midday.',
+      'September was the busiest month, not July, the warmest month. January was the quietest.',
+    ],
+    image: '/images/projects/cycling.svg',
+    featured: false,
+    period: 'Autumn 2026',
+    kind: 'Academic project · UCD R',
+  },
+  {
+    id: 'eurostat-internet',
+    title: 'Eurostat Internet Use Analysis',
+    description:
+      'STAT30340 Assignment 1: analysed Eurostat internet use in 2025. Online news rose with formal education, while social-network use was shared more evenly.',
+    longDescription:
+      'Assignment 1 for STAT30340 Data Programming with R at University College Dublin. I loaded the Eurostat internet-use table as a tibble, because the original column names contain spaces and punctuation. The analysis covers email, online news and social networks, including differences by formal education.',
+    technologies: ['R', 'dplyr', 'readxl'],
+    achievements: [
+      'Loaded 152 rows and 10 columns from the Eurostat Excel file and kept the original column names.',
+      'Seven countries had at least 90% of people using the internet for email. The Netherlands was highest, at 97.7%.',
+      'Norway had the highest share of people reading the news online.',
+      'Online news rose from low to high formal education. Social networks were shared more evenly, and Ireland was one of five countries where the low-education group was higher.',
+    ],
+    image: '/images/projects/internet.svg',
+    featured: false,
+    period: 'Autumn 2026',
+    kind: 'Academic project · UCD R',
+  },
   {
     id: 'sibiku-sibi',
     title: 'SIBI Sign Language Learning Application',
@@ -108,48 +339,6 @@ export const projects: Project[] = [
     kind: 'Undergraduate final project',
   },
   {
-    id: 'customer-churn',
-    title: 'Customer Churn Analysis',
-    description:
-      'STAT40800 coursework: explored churn for 1,400 telecom customers with statistical tests, logistic regression, Random Forest, and clustering.',
-    longDescription:
-      'Coursework for STAT40800 at University College Dublin. Combined telecom customer data for 1,400 customers and explored churn patterns with pandas, Matplotlib and Seaborn. Used t-tests, a chi-square test, logistic regression and a Random Forest classifier to study and predict churn. Applied k-means and Ward clustering to group customers; tenure and contract type were the clearest patterns linked to churn.',
-    technologies: [
-      'Python',
-      'pandas',
-      'Matplotlib',
-      'Seaborn',
-      'scikit-learn',
-    ],
-    achievements: [
-      'Combined telecom customer data for 1,400 customers and explored churn patterns with pandas, Matplotlib and Seaborn.',
-      'Used t-tests, a chi-square test, logistic regression and a Random Forest classifier to study and predict churn.',
-      'Applied k-means and Ward clustering to group customers; tenure and contract type were the clearest patterns linked to churn.',
-    ],
-    image: '/images/projects/churn.svg',
-    featured: true,
-    period: 'Autumn 2026',
-    kind: 'Academic project · UCD',
-  },
-  {
-    id: 'ireland-earnings',
-    title: 'Ireland Earnings and Employment Analysis',
-    description:
-      'STAT30340 coursework: analysed CSO Ireland earnings, hours and employment for 17 sectors from 2008 to 2025 in R.',
-    longDescription:
-      'Coursework for STAT30340 at University College Dublin. Analysed CSO Ireland data on earnings, hours and employment for 17 sectors from 2008 to 2025, using dplyr, ggplot2 and purrr. Used the ggridges package to compare earnings-growth distributions across sectors and time periods. Wrote an R function and S3 methods to estimate annual growth rates, confidence intervals and doubling times by sector.',
-    technologies: ['R', 'dplyr', 'ggplot2', 'purrr', 'ggridges'],
-    achievements: [
-      'Analysed CSO Ireland data on earnings, hours and employment for 17 sectors from 2008 to 2025, using dplyr, ggplot2 and purrr.',
-      'Used the ggridges package to compare earnings-growth distributions across sectors and time periods.',
-      'Wrote an R function and S3 methods to estimate annual growth rates, confidence intervals and doubling times by sector.',
-    ],
-    image: '/images/projects/earnings.svg',
-    featured: true,
-    period: 'Autumn 2026',
-    kind: 'Academic project · UCD',
-  },
-  {
     id: 'dpmptsp-website',
     title: 'DPMPTSP Kabupaten Sumedang Website',
     description:
@@ -162,7 +351,7 @@ export const projects: Project[] = [
       'The office IT team later studied this work because Laravel was not yet in use in the team.',
     ],
     image: '/images/projects/dpmptsp.svg',
-    featured: true,
+    featured: false,
     period: 'Sep 2024 – Dec 2024',
     kind: 'Work project',
   },

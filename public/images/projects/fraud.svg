@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Card transaction risk review">
+  <rect width="320" height="200" fill="#FDECEC"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <rect x="56" y="78" width="36" height="66" rx="4" fill="#8D2F2F"/>
+  <rect x="112" y="96" width="36" height="48" rx="4" fill="#1B2A41"/>
+  <rect x="168" y="64" width="36" height="80" rx="4" fill="#C2316A"/>
+  <rect x="224" y="108" width="36" height="36" rx="4" fill="#1B2A41"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Hold threshold · 51 of 75 frauds caught</text>
+</svg>

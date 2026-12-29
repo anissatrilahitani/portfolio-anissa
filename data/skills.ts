@@ -29,11 +29,15 @@ export const skillGroups = [
       'ggplot2',
       'purrr',
       'readr',
+      'DuckDB',
+      'Matplotlib',
+      'Seaborn',
+      'Tableau',
     ],
   },
   {
     name: 'Web and databases',
-    items: ['Laravel', 'React.js', 'NestJS', 'Flask', 'MongoDB'],
+    items: ['Laravel', 'React.js', 'NestJS', 'Flask', 'FastAPI', 'MongoDB'],
   },
   {
     name: 'Machine learning',
@@ -41,7 +45,7 @@ export const skillGroups = [
   },
   {
     name: 'Tools',
-    items: ['Google Colab', 'Microsoft Word', 'Excel', 'PowerPoint'],
+    items: ['Tableau Public', 'Google Colab', 'Microsoft Word', 'Excel', 'PowerPoint'],
   },
 ]
 

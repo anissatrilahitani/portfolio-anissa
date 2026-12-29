@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Ireland jobs and pay monitor">
+  <rect width="320" height="200" fill="#F3EEF8"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <path d="M48 136 L 96 124 L 144 118 L 192 96 L 240 88 L 288 74" fill="none" stroke="#1B2A41" stroke-width="4"/>
+  <path d="M48 112 L 96 116 L 144 108 L 192 114 L 240 102 L 288 98" fill="none" stroke="#C2316A" stroke-width="3"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Jobs recovered · real pay lagged</text>
+</svg>

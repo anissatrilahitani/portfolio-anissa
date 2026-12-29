@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dublin house price monitor">
+  <rect width="320" height="200" fill="#FFF6E8"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <rect x="56" y="100" width="28" height="44" rx="4" fill="#1B2A41"/>
+  <rect x="100" y="84" width="28" height="60" rx="4" fill="#C2316A"/>
+  <rect x="144" y="72" width="28" height="72" rx="4" fill="#1B2A41"/>
+  <rect x="188" y="60" width="28" height="84" rx="4" fill="#C2316A"/>
+  <rect x="232" y="52" width="28" height="92" rx="4" fill="#1B2A41"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Dublin median · €500,000</text>
+</svg>

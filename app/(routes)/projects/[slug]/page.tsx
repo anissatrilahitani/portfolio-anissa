@@ -58,6 +58,11 @@ export default function ProjectPage() {
                 Demo
               </a>
             )}
+            {project.extraUrl && (
+              <a href={project.extraUrl} target="_blank" rel="noreferrer">
+                {project.extraLabel ?? 'More'}
+              </a>
+            )}
             {project.github && (
               <a href={project.github} target="_blank" rel="noreferrer">
                 Code

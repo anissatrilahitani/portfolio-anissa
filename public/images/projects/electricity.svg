@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Ireland electricity demand forecast">
+  <rect width="320" height="200" fill="#E7F3F1"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <path d="M48 128 C 78 118, 96 86, 128 92 S 176 140, 208 108 S 248 72, 292 84" fill="none" stroke="#0F6E6B" stroke-width="4"/>
+  <path d="M48 140 C 82 132, 104 108, 136 112 S 184 146, 216 124 S 252 96, 292 104" fill="none" stroke="#1B2A41" stroke-width="3"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Day-ahead demand · test MAE 106 MW</text>
+</svg>

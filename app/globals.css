@@ -4,12 +4,12 @@
   --paper: #ffffff;
   --ink: #1b2a41;
   --muted: #56627a;
-  --hl: #fad0dc;
   --accent: #c2316a;
   --news: #ece7fb;
   --card: #fff1e6;
   --card-hover: #ffe6d3;
   --btn: #fad0dc;
+  --rose: #b03a63;
   --rule: #eee6e8;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -55,25 +55,16 @@ button {
   padding: 48px 0 80px;
 }
 
-.mk {
-  background: linear-gradient(var(--hl), var(--hl)) 0 88% / 0% 42% no-repeat;
-  transition: background-size 0.9s var(--ease) 0.2s;
-}
-
-.ready .mk {
-  background-size: 100% 42%;
-}
-
 a.hl {
   color: var(--ink);
-  text-decoration: none;
-  background: var(--hl);
-  padding: 0 3px;
-  border-radius: 2px;
+  text-decoration: underline;
+  text-decoration-color: var(--rose);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 a.hl:hover {
-  background: #f4a9bf;
+  color: var(--rose);
 }
 
 .lab-top {
@@ -136,17 +127,78 @@ a.hl:hover {
   justify-content: center;
 }
 
-.lab-pills a {
-  font-size: 14px;
-  font-weight: 600;
-  padding: 2px 10px;
-  border-radius: 4px;
-  background: var(--hl);
+.lab-pills a,
+.lab-btns a,
+.lab-btns button {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 16px;
+  border: 1px solid var(--rose);
+  border-radius: 6px;
+  color: var(--rose);
+  font-size: 15px;
+  font-weight: 700;
   text-decoration: none;
+  transition: background 0.15s, color 0.15s;
 }
 
-.lab-pills a:hover {
-  background: #f4a9bf;
+.lab-pills a:hover,
+.lab-btns a:hover,
+.lab-btns button:hover,
+.lab-btns button[aria-expanded="true"] {
+  background: var(--rose);
+  color: #fff;
+}
+
+.lab-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 14px;
+}
+
+.lab-filter button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border: 1px solid var(--rose);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--rose);
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.15s, color 0.15s;
+}
+
+.lab-filter button span {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+.lab-filter button:hover {
+  background: #fbe4ea;
+}
+
+.lab-filter button[aria-pressed="true"] {
+  background: var(--rose);
+  color: #fff;
+}
+
+.lab-pills a:active,
+.lab-btns a:active,
+.lab-btns button:active {
+  transform: translateY(1px);
+}
+
+@media (pointer: coarse), (max-width: 760px) {
+  .lab-filter button,
+  .lab-pills a,
+  .lab-btns a,
+  .lab-btns button {
+    min-height: 44px;
+  }
 }
 
 .lab-page h2 {
@@ -189,6 +241,53 @@ a.hl:hover {
   color: var(--muted);
   text-align: right;
   font-size: 14px;
+}
+
+/* Experience and education rows: date, a small icon badge for the kind of
+   role, then the text. The badge gives each row something to anchor on. */
+.lab-news .lab-rows li {
+  grid-template-columns: 110px 32px 1fr;
+  gap: 14px;
+  align-items: start;
+  padding: 7px 0;
+}
+
+.lab-rows i {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--rose);
+  font-style: normal;
+}
+
+.lab-rows time {
+  padding-top: 5px;
+}
+
+.lab-rows span {
+  padding-top: 3px;
+}
+
+.lab-skill-group b {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.lab-skill-group b svg,
+.lab-certs li svg {
+  flex: none;
+  color: var(--rose);
+}
+
+.lab-certs li img {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
 }
 
 .lab-more,
@@ -256,7 +355,6 @@ a.hl:hover {
 }
 
 .lab-skill-group b {
-  display: block;
   margin-bottom: 4px;
 }
 
@@ -331,27 +429,9 @@ a.hl:hover {
 .lab-btns {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 12px;
-  margin-top: 8px;
-  font-size: 14px;
-  font-weight: 600;
+  gap: 8px 10px;
+  margin-top: 12px;
   align-items: center;
-}
-
-.lab-btns a,
-.lab-btns button {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  text-decoration: none;
-  padding: 1px 4px;
-  border-radius: 3px;
-  background: var(--btn);
-}
-
-.lab-btns a:hover,
-.lab-btns button:hover {
-  background: #f4a9bf;
 }
 
 .lab-bib pre {
@@ -364,13 +444,12 @@ a.hl:hover {
 }
 
 .lab-tag {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 800;
-  color: #fff;
-  background: var(--accent);
-  padding: 1px 8px;
-  border-radius: 999px;
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--rose);
   margin-bottom: 6px;
 }
 
@@ -383,11 +462,13 @@ a.hl:hover {
 .lab-detail a.back {
   display: inline-block;
   margin-bottom: 18px;
+  padding: 6px 0;
   font-weight: 700;
   text-decoration: none;
-  background: var(--hl);
-  padding: 2px 10px;
-  border-radius: 4px;
+}
+
+.lab-detail a.back:hover {
+  color: var(--rose);
 }
 
 .lab-detail h1 {
@@ -419,11 +500,102 @@ a.hl:hover {
   margin-top: 16px;
 }
 
+.lab-gallery button {
+  display: block;
+  padding: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
 .lab-gallery img {
+  display: block;
   width: 100%;
   height: 120px;
   object-fit: cover;
-  border-radius: 6px;
+  object-position: top;
+  transition: transform 0.3s var(--ease);
+}
+
+.lab-gallery button:hover img {
+  transform: scale(1.04);
+}
+
+.lab-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 16px;
+  background: rgb(27 42 65 / 0.88);
+  animation: lab-fade 0.2s var(--ease);
+}
+
+.lab-lightbox figure {
+  margin: 0;
+  max-width: min(1100px, 100%);
+}
+
+.lab-lightbox figure img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 140px);
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.lab-lightbox figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 10px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.lab-lightbox-close,
+.lab-lightbox-nav {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--btn);
+}
+
+.lab-lightbox-close:hover,
+.lab-lightbox-nav:hover {
+  background: #f4a9bf;
+}
+
+.lab-lightbox-close {
+  top: 12px;
+  right: 16px;
+}
+
+.lab-lightbox-nav {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lab-lightbox-nav.prev {
+  left: 16px;
+}
+
+.lab-lightbox-nav.next {
+  right: 16px;
+}
+
+@keyframes lab-fade {
+  from {
+    opacity: 0;
+  }
 }
 
 @media (max-width: 760px) {
@@ -454,6 +626,22 @@ a.hl:hover {
     text-align: left;
   }
 
+  .lab-news .lab-rows li {
+    grid-template-columns: 32px 1fr;
+    column-gap: 12px;
+  }
+
+  .lab-rows i {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .lab-rows time,
+  .lab-rows span {
+    grid-column: 2;
+    padding-top: 0;
+  }
+
   .lab-pub {
     grid-template-columns: 1fr;
   }
@@ -461,15 +649,17 @@ a.hl:hover {
   .lab-gallery {
     grid-template-columns: 1fr 1fr;
   }
+
+  .lab-lightbox-nav {
+    top: auto;
+    bottom: 12px;
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none;
     animation: none;
-  }
-
-  .mk {
-    background-size: 100% 42%;
   }
 }

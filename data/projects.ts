@@ -4,6 +4,14 @@ export interface ProjectGalleryImage {
   caption?: string
 }
 
+export type ProjectCategory = 'ml' | 'data' | 'web'
+
+export const projectCategories: { id: ProjectCategory; label: string }[] = [
+  { id: 'ml', label: 'Machine learning' },
+  { id: 'data', label: 'Data analysis' },
+  { id: 'web', label: 'Web development' },
+]
+
 export interface Project {
   id: string
   title: string
@@ -20,6 +28,7 @@ export interface Project {
   featured: boolean
   period: string
   kind: string
+  categories: ProjectCategory[]
 }
 
 export const projects: Project[] = [
@@ -44,6 +53,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Applied AI project',
+    categories: ['ml'],
   },
   {
     id: 'ireland-electricity-demand',
@@ -65,6 +75,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data science project',
+    categories: ['ml'],
   },
   {
     id: 'card-fraud-risk',
@@ -85,6 +96,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Machine learning project',
+    categories: ['ml'],
   },
   {
     id: 'ireland-card-payments',
@@ -110,6 +122,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'ireland-hospital-waits',
@@ -132,6 +145,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'dublin-housing-prices',
@@ -154,6 +168,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'ireland-jobs-pay',
@@ -174,6 +189,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',
+    categories: ['data'],
   },
   {
     id: 'customer-churn',
@@ -198,6 +214,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD Python',
+    categories: ['data', 'ml'],
   },
   {
     id: 'car-sales',
@@ -217,6 +234,7 @@ export const projects: Project[] = [
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD Python',
+    categories: ['data'],
   },
   {
     id: 'ireland-earnings',
@@ -235,6 +253,7 @@ export const projects: Project[] = [
     featured: true,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
+    categories: ['data'],
   },
   {
     id: 'dublin-cycling-weather',
@@ -254,6 +273,7 @@ export const projects: Project[] = [
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
+    categories: ['data'],
   },
   {
     id: 'eurostat-internet',
@@ -273,6 +293,322 @@ export const projects: Project[] = [
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
+    categories: ['data'],
+  },
+  {
+    id: 'radarunaim-erapor',
+    title: "RA Daarun Na'im School Website and E-Report System",
+    description:
+      "School website, online new-student registration and digital report card system for RA Daarun Na'im Ambon, a kindergarten in Maluku.",
+    longDescription:
+      "Team project for RA Daarun Na'im Ambon. The public site introduces the school and takes new-student registrations (SPMB) online. Behind a login, admins manage students, teachers, classes and semesters, teachers record weekly assessments and teaching modules, and report cards are generated, validated, archived and printed. Parents can look up their child's report online. Student and teacher names in the screenshots are blurred for privacy.",
+    technologies: [
+      'Next.js',
+      'React.js',
+      'Ant Design',
+      'NestJS',
+      'Prisma',
+      'PostgreSQL',
+      'Docker',
+    ],
+    achievements: [
+      'Worked as a fullstack developer in a team of five on a NestJS and Prisma API with a PostgreSQL database and a Next.js 14 frontend.',
+      'Covered two signed-in roles: admins manage students, teachers, classes, semesters and learning goals; teachers enter weekly assessments, teaching modules and report cards.',
+      'Delivered online new-student registration (SPMB): a five-step form for parents, a status check by registration number, and an admin review queue that turns accepted applicants into students.',
+      'Supported a daily classroom-tidiness report where teachers upload photo evidence and admins verify it each week.',
+      'Ran the stack with Docker Compose for development and production, behind an nginx reverse proxy.',
+    ],
+    image: '/images/projects/radarunaim/home.jpg',
+    gallery: [
+      {
+        src: '/images/projects/radarunaim/home.jpg',
+        alt: "RA Daarun Na'im home page hero",
+        caption: 'Home page',
+      },
+      {
+        src: '/images/projects/radarunaim/about.jpg',
+        alt: "RA Daarun Na'im about section",
+        caption: 'About the school',
+      },
+      {
+        src: '/images/projects/radarunaim/programs.jpg',
+        alt: "RA Daarun Na'im programme cards",
+        caption: 'Programmes',
+      },
+      {
+        src: '/images/projects/radarunaim/registration.jpg',
+        alt: 'Online new-student registration form, step one',
+        caption: 'Online registration (SPMB)',
+      },
+      {
+        src: '/images/projects/radarunaim/login.jpg',
+        alt: 'Staff and teacher login page',
+        caption: 'Staff login',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-registrations.jpg',
+        alt: 'Admin review queue for new-student registrations',
+        caption: 'Admin: registration review',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-students.jpg',
+        alt: 'Admin student list with names blurred',
+        caption: 'Admin: students (names blurred)',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-tidiness.jpg',
+        alt: 'Admin classroom tidiness report with teacher names blurred',
+        caption: 'Admin: classroom tidiness report',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-learning-goals.jpg',
+        alt: 'Admin learning goals table by week',
+        caption: 'Admin: learning goals',
+      },
+      {
+        src: '/images/projects/radarunaim/admin-archive.jpg',
+        alt: 'Admin report card archive grouped by semester',
+        caption: 'Admin: report card archive',
+      },
+    ],
+    liveUrl: 'https://radarunaim.com',
+    featured: true,
+    period: '2024 – 2026',
+    kind: 'Web project · Team',
+    categories: ['web'],
+  },
+  {
+    id: 'kinetra-workshop',
+    title: 'Kinetra Workshop Management SaaS',
+    description:
+      'Multi-tenant SaaS for motorcycle and car workshops: work orders, cashier, spare-part stock, customers and a mobile view for mechanics.',
+    longDescription:
+      'Kinetra is a work-in-progress SaaS that lets independent workshops run their day from one place: a work order board, cashier and invoices, spare-part stock, customer and vehicle records, reports and a phone-sized view for mechanics. The Go backend currently serves sign-up, email verification, login and customer management, with each workshop isolated by PostgreSQL row-level security. The other screens are finished in the React app and run on sample data until their endpoints are built. Workshop and customer names in the screenshots are demo data.',
+    technologies: [
+      'Go',
+      'Gin',
+      'PostgreSQL',
+      'React.js',
+      'TypeScript',
+      'Redis',
+      'Docker',
+    ],
+    achievements: [
+      'Designed the API contract first in OpenAPI and generated both the Go server interfaces (oapi-codegen) and the typed React Query client (orval) from it.',
+      'Built sign-up, email verification and login with JWT access tokens, with every workshop isolated through PostgreSQL row-level security and a separate low-privilege database role for the API.',
+      'Implemented customer and vehicle management end to end, from sqlc queries to the searchable customer screen.',
+      'Sent verification email through a River background worker, captured locally by Mailpit.',
+      'Built the React + Vite frontend with TanStack Router, React Query and Tailwind, including a kanban work order board, cashier with split payments, stock card and a mobile mechanic view.',
+      'Ran Postgres, Valkey and Mailpit with Docker Compose for development, and the API, migrations and Caddy with Docker Compose for deployment.',
+    ],
+    image: '/images/projects/kinetra/dashboard.jpg',
+    gallery: [
+      {
+        src: '/images/projects/kinetra/dashboard.jpg',
+        alt: 'Kinetra dashboard with service queue and low stock list',
+        caption: 'Dashboard',
+      },
+      {
+        src: '/images/projects/kinetra/work-orders.jpg',
+        alt: 'Kanban board of work orders by status',
+        caption: 'Work order board',
+      },
+      {
+        src: '/images/projects/kinetra/work-order-new.jpg',
+        alt: 'New work order form with vehicle and complaint',
+        caption: 'New work order',
+      },
+      {
+        src: '/images/projects/kinetra/customers.jpg',
+        alt: 'Customer list and detail with vehicles',
+        caption: 'Customers (live API)',
+      },
+      {
+        src: '/images/projects/kinetra/cashier.jpg',
+        alt: 'Cashier screen with invoice and payment options',
+        caption: 'Cashier',
+      },
+      {
+        src: '/images/projects/kinetra/stock.jpg',
+        alt: 'Spare-part stock table with stock card',
+        caption: 'Spare-part stock',
+      },
+      {
+        src: '/images/projects/kinetra/reports.jpg',
+        alt: 'Monthly report with revenue chart and mechanic performance',
+        caption: 'Reports',
+      },
+      {
+        src: '/images/projects/kinetra/mechanic.jpg',
+        alt: 'Mobile mechanic view with current job and queue',
+        caption: 'Mechanic view (mobile)',
+      },
+      {
+        src: '/images/projects/kinetra/booking.jpg',
+        alt: 'Mobile online service booking page',
+        caption: 'Online booking (mobile)',
+      },
+      {
+        src: '/images/projects/kinetra/login.jpg',
+        alt: 'Kinetra sign-in page',
+        caption: 'Sign in',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/kinetra',
+    featured: true,
+    period: 'Dec 2026 – present',
+    kind: 'Web project · In progress',
+    categories: ['web'],
+  },
+  {
+    id: 'cukupi-finance',
+    title: 'Cukupi Personal Finance App',
+    description:
+      'Personal finance web app in Indonesian that tells you how much is safe to spend each day until the next payday, with budgets, bills, debts, savings goals and investments.',
+    longDescription:
+      'Cukupi helps people make their money last until the end of the month. It records income and spending, splits a budget across categories from payday to payday and turns what is left into a safe daily amount. It also tracks bills and subscriptions, debts and arisan groups, savings goals and an investment portfolio. The web app works on desktop with a sidebar and on phones with a bottom tab bar. This is the frontend only, running on sample data; the API, admin panel and mobile app are planned.',
+    technologies: ['Next.js', 'React.js', 'TypeScript', 'Tailwind CSS'],
+    achievements: [
+      'Built the web app with Next.js 16 App Router, React 19, TypeScript and Tailwind 4, with a landing page, sign-in, onboarding and 12 app screens.',
+      'Designed the budget logic: each category runs from payday to payday, leftover money can roll into the next period, and the remaining total is divided into a safe amount to spend per day.',
+      'Organised the code by feature (transactions, budgets, goals, investments and more), each with its own types, pure calculation helpers and a single api.ts data entry point, so switching from sample data to the real API touches one file per feature.',
+      'Made every screen responsive: a sidebar layout on desktop and a bottom tab bar with a quick-add button on phones, plus light and dark themes from shared design tokens.',
+    ],
+    image: '/images/projects/cukupi/overview.jpg',
+    gallery: [
+      {
+        src: '/images/projects/cukupi/overview.jpg',
+        alt: 'Cukupi overview with balance, income, spending and insights',
+        caption: 'Overview',
+      },
+      {
+        src: '/images/projects/cukupi/landing.jpg',
+        alt: 'Cukupi landing page hero',
+        caption: 'Landing page',
+      },
+      {
+        src: '/images/projects/cukupi/landing-features.jpg',
+        alt: 'Cukupi feature section on the landing page',
+        caption: 'Features',
+      },
+      {
+        src: '/images/projects/cukupi/transactions.jpg',
+        alt: 'Transaction list with spending by category',
+        caption: 'Transactions',
+      },
+      {
+        src: '/images/projects/cukupi/budget.jpg',
+        alt: 'Budget by category with safe daily spending amount',
+        caption: 'Budget',
+      },
+      {
+        src: '/images/projects/cukupi/bills.jpg',
+        alt: 'Upcoming bills with calendar',
+        caption: 'Bills and subscriptions',
+      },
+      {
+        src: '/images/projects/cukupi/savings-goals.jpg',
+        alt: 'Savings goals with progress and deposit plan',
+        caption: 'Savings goals',
+      },
+      {
+        src: '/images/projects/cukupi/investments.jpg',
+        alt: 'Investment portfolio with allocation',
+        caption: 'Investments',
+      },
+      {
+        src: '/images/projects/cukupi/overview-mobile.jpg',
+        alt: 'Cukupi overview on a phone',
+        caption: 'Overview (mobile)',
+      },
+      {
+        src: '/images/projects/cukupi/budget-mobile.jpg',
+        alt: 'Cukupi budget on a phone',
+        caption: 'Budget (mobile)',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/cukupi',
+    featured: true,
+    period: '2026 – present',
+    kind: 'Web project · In progress',
+    categories: ['web'],
+  },
+  {
+    id: 'melekinfo-portal',
+    title: 'MelekInfo News Portal',
+    description:
+      'Headless WordPress news portal with an Astro frontend, covering money, tech, travel and everyday life in Indonesia.',
+    longDescription:
+      'MelekInfo is a digital news publication about money, tech, travel and everyday life in Indonesia. Editors write in WordPress, which visitors never see; the public site is an Astro server-rendered frontend that pulls articles from the WordPress REST API, caches them and refreshes the cache as soon as an article is saved.',
+    technologies: [
+      'Astro',
+      'TypeScript',
+      'Tailwind CSS',
+      'WordPress',
+      'PHP',
+      'Docker',
+    ],
+    achievements: [
+      'Built a headless setup: WordPress and MariaDB as the CMS, and an Astro 7 SSR frontend with Tailwind 4 that fetches articles server-side and keeps them in an in-memory cache.',
+      'Wrote a WordPress mu-plugin that revalidates the frontend cache on save, opens drafts through signed one-hour preview links, redirects public WordPress pages and turns off XML-RPC and comments.',
+      'Served an English edition from the same routes under /en/ through middleware rewrites, with its own categories and about, contact and legal pages.',
+      'Sanitised article HTML (scripts removed, embeds limited to YouTube, Vimeo, Instagram, X, TikTok and Spotify) and inserted ad slots and related-article links between paragraphs.',
+      'Added reader features: table of contents, text size, listen aloud, saved articles, search, dark mode and share buttons.',
+      'Handled SEO with structured data, a Google News sitemap, RSS and noindex rules for thin pages, and deployed with Docker Compose and Caddy on a small VPS.',
+    ],
+    image: '/images/projects/melekinfo/home.jpg',
+    gallery: [
+      {
+        src: '/images/projects/melekinfo/home.jpg',
+        alt: 'MelekInfo home page with headline and most read',
+        caption: 'Home',
+      },
+      {
+        src: '/images/projects/melekinfo/home-latest.jpg',
+        alt: 'Home page article grid and latest stories',
+        caption: 'Latest stories',
+      },
+      {
+        src: '/images/projects/melekinfo/article.jpg',
+        alt: 'Article page with byline, share buttons and contents',
+        caption: 'Article',
+      },
+      {
+        src: '/images/projects/melekinfo/article-body.jpg',
+        alt: 'Article body with editor picks sidebar',
+        caption: 'Article body',
+      },
+      {
+        src: '/images/projects/melekinfo/category.jpg',
+        alt: 'Travel category page',
+        caption: 'Category',
+      },
+      {
+        src: '/images/projects/melekinfo/search.jpg',
+        alt: 'Search results for visa',
+        caption: 'Search',
+      },
+      {
+        src: '/images/projects/melekinfo/about.jpg',
+        alt: 'MelekInfo about us page',
+        caption: 'About',
+      },
+      {
+        src: '/images/projects/melekinfo/home-mobile.jpg',
+        alt: 'Home page on a phone',
+        caption: 'Home (mobile)',
+      },
+      {
+        src: '/images/projects/melekinfo/article-mobile.jpg',
+        alt: 'Article page on a phone',
+        caption: 'Article (mobile)',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/Melekinfo',
+    featured: true,
+    period: 'Nov – Dec 2026',
+    kind: 'Web project',
+    categories: ['web'],
   },
   {
     id: 'sibiku-sibi',
@@ -359,23 +695,7 @@ export const projects: Project[] = [
     featured: true,
     period: '2024 – 2025',
     kind: 'Undergraduate final project',
-  },
-  {
-    id: 'dpmptsp-website',
-    title: 'DPMPTSP Kabupaten Sumedang Website',
-    description:
-      'Built a new DPMPTSP website in PHP with Laravel during the data analyst assistant placement. The office IT team later studied the work because Laravel was not yet in use there.',
-    longDescription:
-      'During the Data Analyst Assistant role at DPMPTSP Kabupaten Sumedang, I built a new DPMPTSP website in PHP with the Laravel framework. The office IT team later studied this work because Laravel was not yet in use in the team.',
-    technologies: ['PHP', 'Laravel'],
-    achievements: [
-      'Built a new DPMPTSP website in PHP with the Laravel framework.',
-      'The office IT team later studied this work because Laravel was not yet in use in the team.',
-    ],
-    image: '/images/projects/dpmptsp.svg',
-    featured: false,
-    period: 'Sep 2024 – Dec 2024',
-    kind: 'Work project',
+    categories: ['ml', 'web'],
   },
 ]
 

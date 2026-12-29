@@ -15,7 +15,7 @@ export interface Skill {
 export const skillGroups = [
   {
     name: 'Programming',
-    items: ['Python', 'R', 'SQL', 'PHP', 'JavaScript', 'HTML'],
+    items: ['Python', 'R', 'SQL', 'PHP', 'JavaScript', 'TypeScript', 'Go', 'HTML'],
   },
   {
     name: 'Data',
@@ -40,11 +40,19 @@ export const skillGroups = [
     items: [
       'Laravel',
       'React.js',
+      'Next.js',
       'NestJS',
+      'Express.js',
+      'Gin',
       'Flask',
       'FastAPI',
       'Streamlit',
       'MongoDB',
+      'PostgreSQL',
+      'MySQL',
+      'Redis',
+      'Kafka',
+      'RabbitMQ',
     ],
   },
   {
@@ -60,7 +68,14 @@ export const skillGroups = [
   },
   {
     name: 'Tools',
-    items: ['Tableau Public', 'Google Colab', 'Microsoft Word', 'Excel', 'PowerPoint'],
+    items: [
+      'Docker',
+      'Tableau Public',
+      'Google Colab',
+      'Microsoft Word',
+      'Excel',
+      'PowerPoint',
+    ],
   },
 ]
 

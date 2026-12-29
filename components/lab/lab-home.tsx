@@ -3,12 +3,56 @@
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { Github, Linkedin, Mail, Plus } from 'lucide-react'
+import {
+  Award,
+  BarChart3,
+  BookOpen,
+  Brain,
+  Briefcase,
+  Camera,
+  Code2,
+  Gift,
+  Github,
+  Globe,
+  GraduationCap,
+  Linkedin,
+  Mail,
+  Plus,
+  School,
+  ShoppingBasket,
+  Users,
+  Wrench,
+  type LucideIcon,
+} from 'lucide-react'
+import { SkillLogo } from '@/components/lab/skill-logo'
 import { profile, news, newsMore } from '@/data/profile'
-import { projects, thesis } from '@/data/projects'
+import {
+  projects,
+  projectCategories,
+  thesis,
+  type ProjectCategory,
+} from '@/data/projects'
 import { experiences, additionalExperience } from '@/data/experience'
 import { education, certifications } from '@/data/education'
 import { skillGroups } from '@/data/skills'
+
+const skillGroupIcons: Record<string, LucideIcon> = {
+  Programming: Code2,
+  Data: BarChart3,
+  'Web and databases': Globe,
+  'Machine learning': Brain,
+  Tools: Wrench,
+}
+
+// One icon per role, picked from what the job actually was.
+const experienceIcons: Record<string, LucideIcon> = {
+  'sdn-awilega': School,
+  'freelance-social': Camera,
+  dpmptsp: BarChart3,
+  'food-sales': ShoppingBasket,
+  'small-gift': Gift,
+  'tkm-teacher': BookOpen,
+}
 
 function range(start: string, end: string) {
   return `${start} – ${end}`
@@ -18,6 +62,12 @@ export function LabHome() {
   const [ready, setReady] = useState(false)
   const [newsOpen, setNewsOpen] = useState(false)
   const [bibOpen, setBibOpen] = useState(false)
+  const [filter, setFilter] = useState<ProjectCategory | 'all'>('web')
+
+  const visibleProjects =
+    filter === 'all'
+      ? projects
+      : projects.filter((project) => project.categories.includes(filter))
 
   useEffect(() => {
     const id = window.setTimeout(() => setReady(true), 20)
@@ -29,9 +79,7 @@ export function LabHome() {
       <main className="lab-main">
         <section className="lab-top">
           <div>
-            <h1>
-              <span className="mk">{profile.name}</span>
-            </h1>
+            <h1>{profile.name}</h1>
             <p>
               Hi, I&apos;m {profile.shortName}. I&apos;m an MSc student in{' '}
               <b>Data &amp; Computational Science</b> at{' '}
@@ -119,7 +167,32 @@ export function LabHome() {
           Projects
         </h2>
         <div className="lab-pubs">
-          {projects.map((project) => (
+          <div
+            className="lab-filter"
+            role="group"
+            aria-label="Filter projects by type"
+          >
+            {[{ id: 'all' as const, label: 'All' }, ...projectCategories].map(
+              (item) => {
+                const count =
+                  item.id === 'all'
+                    ? projects.length
+                    : projects.filter((p) => p.categories.includes(item.id))
+                        .length
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    aria-pressed={filter === item.id}
+                    onClick={() => setFilter(item.id)}
+                  >
+                    {item.label} <span>{count}</span>
+                  </button>
+                )
+              },
+            )}
+          </div>
+          {visibleProjects.map((project) => (
             <article className="lab-pub" key={project.id}>
               <div className="lab-th">
                 <Image
@@ -139,10 +212,10 @@ export function LabHome() {
                   {project.period} · {project.technologies.join(', ')}
                 </p>
                 <div className="lab-btns">
-                  <Link href={`/projects/${project.id}`}>Project</Link>
+                  <Link href={`/projects/${project.id}`}>Read more</Link>
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                      Demo
+                      Live demo
                     </a>
                   )}
                   {project.extraUrl && (
@@ -187,7 +260,7 @@ export function LabHome() {
               <p className="ve">{thesis.venue}</p>
               <div className="lab-btns">
                 <a href={thesis.demo} target="_blank" rel="noreferrer">
-                  Demo
+                  Live demo
                 </a>
                 <button
                   type="button"
@@ -208,33 +281,49 @@ export function LabHome() {
 
         <h2 id="skills">Skills</h2>
         <div className="lab-news">
-          {skillGroups.map((group) => (
-            <div className="lab-skill-group" key={group.name}>
-              <b>{group.name}</b>
-              <ul className="lab-certs">
-                {group.items.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          {skillGroups.map((group) => {
+            const GroupIcon = skillGroupIcons[group.name] ?? Wrench
+            return (
+              <div className="lab-skill-group" key={group.name}>
+                <b>
+                  <GroupIcon size={17} aria-hidden="true" />
+                  {group.name}
+                </b>
+                <ul className="lab-certs">
+                  {group.items.map((item) => (
+                    <li key={item}>
+                      <SkillLogo name={item} />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )
+          })}
         </div>
 
         <h2 id="experience">Experience</h2>
         <div className="lab-news">
-          <ul>
-            {experiences.map((item) => (
-              <li key={item.id}>
-                <time>{range(item.startDate, item.endDate)}</time>
-                <span>
-                  <b>{item.title}</b>, {item.company}. {item.description}
-                </span>
-              </li>
-            ))}
+          <ul className="lab-rows">
+            {experiences.map((item) => {
+              const RowIcon = experienceIcons[item.id] ?? Briefcase
+              return (
+                <li key={item.id}>
+                  <time>{range(item.startDate, item.endDate)}</time>
+                  <i aria-hidden="true">
+                    <RowIcon size={17} />
+                  </i>
+                  <span>
+                    <b>{item.title}</b>, {item.company}. {item.description}
+                  </span>
+                </li>
+              )
+            })}
           </ul>
           <ul className="lab-certs">
             {additionalExperience.map((item) => (
               <li key={item.id}>
+                <Users size={15} aria-hidden="true" />
                 {item.title} · {item.period}
               </li>
             ))}
@@ -243,10 +332,13 @@ export function LabHome() {
 
         <h2 id="education">Education</h2>
         <div className="lab-news">
-          <ul>
+          <ul className="lab-rows">
             {education.map((item) => (
               <li key={item.id}>
                 <time>{range(item.startDate, item.endDate)}</time>
+                <i aria-hidden="true">
+                  <GraduationCap size={17} />
+                </i>
                 <span>
                   <b>{item.degree}</b>, {item.institution}.
                   {item.description ? ` ${item.description}` : ''}
@@ -257,7 +349,10 @@ export function LabHome() {
           <ul className="lab-certs">
             {certifications.map((cert) => (
               <li key={cert.name}>
-                {cert.name} <em>· {cert.issuer}, {cert.year}</em>
+                <Award size={15} aria-hidden="true" />
+                <span>
+                  {cert.name} <em>· {cert.issuer}, {cert.year}</em>
+                </span>
               </li>
             ))}
           </ul>

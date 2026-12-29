@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { useParams, useRouter } from 'next/navigation'
 import { useEffect } from 'react'
 import { projects } from '@/data/projects'
+import ProjectGallery from '@/components/projects/project-gallery'
 
 export default function ProjectPage() {
   const router = useRouter()
@@ -55,7 +56,7 @@ export default function ProjectPage() {
           <div className="lab-btns">
             {project.liveUrl && (
               <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                Demo
+                Live demo
               </a>
             )}
             {project.extraUrl && (
@@ -65,7 +66,7 @@ export default function ProjectPage() {
             )}
             {project.github && (
               <a href={project.github} target="_blank" rel="noreferrer">
-                Code
+                Source code
               </a>
             )}
           </div>
@@ -74,17 +75,7 @@ export default function ProjectPage() {
           <>
             <h2>Gallery</h2>
             <div className="lab-news">
-              <div className="lab-gallery">
-                {project.gallery.map((item) => (
-                  <Image
-                    key={item.src}
-                    src={item.src}
-                    alt={item.alt ?? project.title}
-                    width={280}
-                    height={160}
-                  />
-                ))}
-              </div>
+              <ProjectGallery images={project.gallery} title={project.title} />
             </div>
           </>
         )}

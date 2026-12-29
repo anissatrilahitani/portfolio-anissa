@@ -581,6 +581,7 @@ export const projects: Project[] = [
         caption: 'Article (mobile)',
       },
     ],
+    liveUrl: 'https://melekinfo.com/en/',
     github: 'https://github.com/anissatrilahitani/Melekinfo',
     featured: true,
     period: 'Nov – Dec 2026',

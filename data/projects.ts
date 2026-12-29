@@ -47,7 +47,19 @@ export const projects: Project[] = [
       'On a later challenge set of 8 questions, the selected method scored 8/8. Some earlier challenge failures were inspected before the final retrieval rules were fixed.',
       'Published a public Streamlit demo that quotes the saved page or refuses when the pages do not support the question.',
     ],
-    image: '/images/projects/assistant.svg',
+    image: '/images/projects/assistant.jpg',
+    gallery: [
+      {
+        src: '/images/projects/assistant.jpg',
+        alt: 'Ireland Public Information Assistant answering an annual leave question with a citation',
+        caption: 'Cited answer on annual leave',
+      },
+      {
+        src: '/images/projects/assistant-public.jpg',
+        alt: 'Public Streamlit demo quoting the Citizens Information annual leave page',
+        caption: 'Public demo',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/ireland-public-info-assistant',
     liveUrl: 'https://ireland-public-info-assistant.streamlit.app',
     featured: true,
@@ -70,7 +82,14 @@ export const projects: Project[] = [
       'Flagged the remaining risk: evening-peak bias of −58.6 MW, and under-forecasts in 71.1% of 17:00–19:00 hours.',
       'Served the evaluation page and forecast outputs from a small FastAPI app.',
     ],
-    image: '/images/projects/electricity.svg',
+    image: '/images/projects/electricity.jpg',
+    gallery: [
+      {
+        src: '/images/projects/electricity.jpg',
+        alt: 'Ireland electricity demand forecast page with test MAE of 106 MW',
+        caption: 'Forecast evaluation page',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/ireland-electricity-demand',
     featured: true,
     period: 'Dec 2026',
@@ -91,7 +110,14 @@ export const projects: Project[] = [
       'On 56,962 later test transactions, precision was 89.5% and recall was 68.0%, with 6 legitimate payments held.',
       'Explained the selected model with SHAP and served scores from FastAPI.',
     ],
-    image: '/images/projects/fraud.svg',
+    image: '/images/projects/fraud.jpg',
+    gallery: [
+      {
+        src: '/images/projects/fraud.jpg',
+        alt: 'Card transaction risk page with a hold threshold of 0.66',
+        caption: 'Hold threshold review',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/card-fraud-risk',
     featured: true,
     period: 'Dec 2026',
@@ -112,7 +138,19 @@ export const projects: Project[] = [
       'In 2025, Irish resident payment service providers reported €51.01 million of card-payment fraud, a rate of 0.027% of card payment value.',
       'Published separate dashboards for household card spending and payment fraud.',
     ],
-    image: '/images/projects/cards.svg',
+    image: '/images/projects/cards.jpg',
+    gallery: [
+      {
+        src: '/images/projects/cards.jpg',
+        alt: 'Tableau dashboard of Ireland household card spending',
+        caption: 'Household card spending',
+      },
+      {
+        src: '/images/projects/cards-fraud.jpg',
+        alt: 'Tableau dashboard of Ireland payment fraud',
+        caption: 'Payment fraud monitor',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/ireland-card-payments',
     liveUrl:
       'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/IrelandCardPaymentsandFraudMonitor/IrelandHouseholdCardSpending',
@@ -138,7 +176,14 @@ export const projects: Project[] = [
       '124,092 outpatient entries had already waited 12 months or more.',
       'Published charts for the national lists over time, long waits by specialty, and the largest hospital outpatient lists.',
     ],
-    image: '/images/projects/hospitals.svg',
+    image: '/images/projects/hospitals.jpg',
+    gallery: [
+      {
+        src: '/images/projects/hospitals.jpg',
+        alt: 'Tableau dashboard of Ireland hospital waiting lists',
+        caption: 'Waiting list monitor',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/ireland-hospital-waits',
     liveUrl:
       'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/IrelandHospitalWaitingListMonitor/IrelandHospitalWaitingListMonitor',
@@ -161,7 +206,14 @@ export const projects: Project[] = [
       'Kept full-market sales of at least €10,000, because a small number of extreme filings would pull the average away from a typical purchase.',
       'Prepared Tableau charts for the Dublin median by year, Dublin versus the rest of Ireland, Eircode areas, and new versus second-hand prices.',
     ],
-    image: '/images/projects/housing.svg',
+    image: '/images/projects/housing.jpg',
+    gallery: [
+      {
+        src: '/images/projects/housing.jpg',
+        alt: 'Tableau dashboard of Dublin house prices',
+        caption: 'Dublin house price monitor',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/dublin-housing-prices',
     liveUrl:
       'https://public.tableau.com/app/profile/anissa.tri.lahitani5833/viz/DublinHousePriceMonitor/DublinHousePriceMonitor',
@@ -184,7 +236,14 @@ export const projects: Project[] = [
       'Showed national employment, weekly earnings, sector detail, a trend since 2008, and a sortable table.',
       'Kept a saved extract on screen if CSO cannot be reached.',
     ],
-    image: '/images/projects/jobs.svg',
+    image: '/images/projects/jobs.jpg',
+    gallery: [
+      {
+        src: '/images/projects/jobs.jpg',
+        alt: 'Ireland Jobs and Pay Monitor recovery map',
+        caption: 'Jobs and pay monitor',
+      },
+    ],
     github: 'https://github.com/anissatrilahitani/ireland-jobs-pay',
     featured: true,
     period: 'Dec 2026',
@@ -210,7 +269,19 @@ export const projects: Project[] = [
       'Used t-tests, a chi-square test, logistic regression and a Random Forest classifier to study and predict churn.',
       'Applied k-means and Ward clustering to group customers; tenure and contract type were the clearest patterns linked to churn.',
     ],
-    image: '/images/projects/churn.svg',
+    image: '/images/projects/churn.jpg',
+    gallery: [
+      {
+        src: '/images/projects/churn.jpg',
+        alt: 'Churn status and customer measure distributions from the STAT40800 assignment',
+        caption: 'Churn and customer measures',
+      },
+      {
+        src: '/images/projects/churn-rates.jpg',
+        alt: 'Churn rates by internet service, tech support, online security, streaming and payment method',
+        caption: 'Churn rates by service',
+      },
+    ],
     featured: true,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD Python',
@@ -230,7 +301,19 @@ export const projects: Project[] = [
       'Petrol cars were 50.98% of the table, diesel 26.54%, and hybrid 22.49%.',
       'The median sale price was about 7,972, while a few high prices pulled the mean to about 13,829. The dearest car was a 2022 petrol BMW M5 at 168,081.',
     ],
-    image: '/images/projects/cars.svg',
+    image: '/images/projects/cars.jpg',
+    gallery: [
+      {
+        src: '/images/projects/cars.jpg',
+        alt: 'Used car sale price against mileage by fuel type',
+        caption: 'Price against mileage',
+      },
+      {
+        src: '/images/projects/cars-year.jpg',
+        alt: 'Used car sale price against year of manufacture by make',
+        caption: 'Price against year',
+      },
+    ],
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD Python',
@@ -249,7 +332,14 @@ export const projects: Project[] = [
       'Used the ggridges package to compare earnings-growth distributions across sectors and time periods.',
       'Wrote an R function and S3 methods to estimate annual growth rates, confidence intervals and doubling times by sector.',
     ],
-    image: '/images/projects/earnings.svg',
+    image: '/images/projects/earnings.jpg',
+    gallery: [
+      {
+        src: '/images/projects/earnings.jpg',
+        alt: 'Stacked area chart of Irish employment by sector group, 2008 to 2025',
+        caption: 'Employment by sector group',
+      },
+    ],
     featured: true,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
@@ -269,7 +359,14 @@ export const projects: Project[] = [
       'Weekday traffic peaked at 08:00, with a second rise in the afternoon. Weekend traffic was lower and spread around midday.',
       'September was the busiest month, not July, the warmest month. January was the quietest.',
     ],
-    image: '/images/projects/cycling.svg',
+    image: '/images/projects/cycling.jpg',
+    gallery: [
+      {
+        src: '/images/projects/cycling.jpg',
+        alt: 'Daily bicycle counts on Griffith Avenue against daily mean temperature',
+        caption: 'Cycling and temperature',
+      },
+    ],
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',
@@ -289,7 +386,14 @@ export const projects: Project[] = [
       'Norway had the highest share of people reading the news online.',
       'Online news rose from low to high formal education. Social networks were shared more evenly, and Ireland was one of five countries where the low-education group was higher.',
     ],
-    image: '/images/projects/internet.svg',
+    image: '/images/projects/internet.jpg',
+    gallery: [
+      {
+        src: '/images/projects/internet.jpg',
+        alt: 'Eurostat scatter of email use and online news reading by country',
+        caption: 'Email use and online news',
+      },
+    ],
     featured: false,
     period: 'Autumn 2026',
     kind: 'Academic project · UCD R',

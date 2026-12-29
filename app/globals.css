@@ -513,6 +513,7 @@ a.hl:hover {
   width: 100%;
   height: 120px;
   object-fit: cover;
+  object-position: top;
   transition: transform 0.3s var(--ease);
 }
 

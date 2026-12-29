@@ -355,6 +355,89 @@ export const projects: Project[] = [
     categories: ['web'],
   },
   {
+    id: 'kinetra-workshop',
+    title: 'Kinetra Workshop Management SaaS',
+    description:
+      'Multi-tenant SaaS for motorcycle and car workshops: work orders, cashier, spare-part stock, customers and a mobile view for mechanics.',
+    longDescription:
+      'Kinetra is a work-in-progress SaaS that lets independent workshops run their day from one place: a work order board, cashier and invoices, spare-part stock, customer and vehicle records, reports and a phone-sized view for mechanics. The Go backend currently serves sign-up, email verification, login and customer management, with each workshop isolated by PostgreSQL row-level security. The other screens are finished in the React app and run on sample data until their endpoints are built. Workshop and customer names in the screenshots are demo data.',
+    technologies: [
+      'Go',
+      'Gin',
+      'PostgreSQL',
+      'React.js',
+      'TypeScript',
+      'Redis',
+      'Docker',
+    ],
+    achievements: [
+      'Designed the API contract first in OpenAPI and generated both the Go server interfaces (oapi-codegen) and the typed React Query client (orval) from it.',
+      'Built sign-up, email verification and login with JWT access tokens, with every workshop isolated through PostgreSQL row-level security and a separate low-privilege database role for the API.',
+      'Implemented customer and vehicle management end to end, from sqlc queries to the searchable customer screen.',
+      'Sent verification email through a River background worker, captured locally by Mailpit.',
+      'Built the React + Vite frontend with TanStack Router, React Query and Tailwind, including a kanban work order board, cashier with split payments, stock card and a mobile mechanic view.',
+      'Ran Postgres, Valkey and Mailpit with Docker Compose for development, and the API, migrations and Caddy with Docker Compose for deployment.',
+    ],
+    image: '/images/projects/kinetra/dashboard.jpg',
+    gallery: [
+      {
+        src: '/images/projects/kinetra/dashboard.jpg',
+        alt: 'Kinetra dashboard with service queue and low stock list',
+        caption: 'Dashboard',
+      },
+      {
+        src: '/images/projects/kinetra/work-orders.jpg',
+        alt: 'Kanban board of work orders by status',
+        caption: 'Work order board',
+      },
+      {
+        src: '/images/projects/kinetra/work-order-new.jpg',
+        alt: 'New work order form with vehicle and complaint',
+        caption: 'New work order',
+      },
+      {
+        src: '/images/projects/kinetra/customers.jpg',
+        alt: 'Customer list and detail with vehicles',
+        caption: 'Customers (live API)',
+      },
+      {
+        src: '/images/projects/kinetra/cashier.jpg',
+        alt: 'Cashier screen with invoice and payment options',
+        caption: 'Cashier',
+      },
+      {
+        src: '/images/projects/kinetra/stock.jpg',
+        alt: 'Spare-part stock table with stock card',
+        caption: 'Spare-part stock',
+      },
+      {
+        src: '/images/projects/kinetra/reports.jpg',
+        alt: 'Monthly report with revenue chart and mechanic performance',
+        caption: 'Reports',
+      },
+      {
+        src: '/images/projects/kinetra/mechanic.jpg',
+        alt: 'Mobile mechanic view with current job and queue',
+        caption: 'Mechanic view (mobile)',
+      },
+      {
+        src: '/images/projects/kinetra/booking.jpg',
+        alt: 'Mobile online service booking page',
+        caption: 'Online booking (mobile)',
+      },
+      {
+        src: '/images/projects/kinetra/login.jpg',
+        alt: 'Kinetra sign-in page',
+        caption: 'Sign in',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/bengkel',
+    featured: true,
+    period: 'Dec 2026 – present',
+    kind: 'Web project · In progress',
+    categories: ['web'],
+  },
+  {
     id: 'sibiku-sibi',
     title: 'SIBI Sign Language Learning Application',
     description:

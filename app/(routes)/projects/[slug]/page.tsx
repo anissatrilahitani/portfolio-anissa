@@ -56,7 +56,7 @@ export default function ProjectPage() {
           <div className="lab-btns">
             {project.liveUrl && (
               <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                Demo
+                Live demo
               </a>
             )}
             {project.extraUrl && (
@@ -66,7 +66,7 @@ export default function ProjectPage() {
             )}
             {project.github && (
               <a href={project.github} target="_blank" rel="noreferrer">
-                Code
+                Source code
               </a>
             )}
           </div>

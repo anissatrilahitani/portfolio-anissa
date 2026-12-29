@@ -29,9 +29,7 @@ export function LabHome() {
       <main className="lab-main">
         <section className="lab-top">
           <div>
-            <h1>
-              <span className="mk">{profile.name}</span>
-            </h1>
+            <h1>{profile.name}</h1>
             <p>
               Hi, I&apos;m {profile.shortName}. I&apos;m an MSc student in{' '}
               <b>Data &amp; Computational Science</b> at{' '}
@@ -138,10 +136,10 @@ export function LabHome() {
                   {project.period} · {project.technologies.join(', ')}
                 </p>
                 <div className="lab-btns">
-                  <Link href={`/projects/${project.id}`}>Project</Link>
+                  <Link href={`/projects/${project.id}`}>Read more</Link>
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                      Demo
+                      Live demo
                     </a>
                   )}
                   {project.extraUrl && (
@@ -186,7 +184,7 @@ export function LabHome() {
               <p className="ve">{thesis.venue}</p>
               <div className="lab-btns">
                 <a href={thesis.demo} target="_blank" rel="noreferrer">
-                  Demo
+                  Live demo
                 </a>
                 <button
                   type="button"

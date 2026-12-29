@@ -36,6 +36,8 @@ const logos: Record<string, string> = {
   PostgreSQL: devicon('postgresql'),
   MySQL: devicon('mysql'),
   Redis: devicon('redis'),
+  Kafka: devicon('apachekafka'),
+  RabbitMQ: devicon('rabbitmq'),
   'scikit-learn': devicon('scikitlearn'),
   PyTorch: devicon('pytorch'),
   OpenCV: devicon('opencv'),

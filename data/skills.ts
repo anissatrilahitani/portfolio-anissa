@@ -50,6 +50,8 @@ export const skillGroups = [
       'PostgreSQL',
       'MySQL',
       'Redis',
+      'Kafka',
+      'RabbitMQ',
     ],
   },
   {

@@ -15,6 +15,8 @@ const logos: Record<string, string> = {
   R: devicon('r'),
   PHP: devicon('php'),
   JavaScript: devicon('javascript'),
+  TypeScript: devicon('typescript'),
+  Go: devicon('go'),
   HTML: devicon('html5'),
   pandas: devicon('pandas'),
   NumPy: devicon('numpy'),

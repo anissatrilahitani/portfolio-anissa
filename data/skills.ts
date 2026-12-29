@@ -15,7 +15,7 @@ export interface Skill {
 export const skillGroups = [
   {
     name: 'Programming',
-    items: ['Python', 'R', 'SQL', 'PHP', 'JavaScript', 'HTML'],
+    items: ['Python', 'R', 'SQL', 'PHP', 'JavaScript', 'TypeScript', 'Go', 'HTML'],
   },
   {
     name: 'Data',

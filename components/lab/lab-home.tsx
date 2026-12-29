@@ -62,7 +62,7 @@ export function LabHome() {
   const [ready, setReady] = useState(false)
   const [newsOpen, setNewsOpen] = useState(false)
   const [bibOpen, setBibOpen] = useState(false)
-  const [filter, setFilter] = useState<ProjectCategory | 'all'>('all')
+  const [filter, setFilter] = useState<ProjectCategory | 'all'>('web')
 
   const visibleProjects =
     filter === 'all'

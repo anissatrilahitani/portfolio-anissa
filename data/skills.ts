@@ -2,7 +2,9 @@ export type SkillCategory =
   | 'All'
   | 'Programming'
   | 'Data'
-  | 'Web and databases'
+  | 'Frontend'
+  | 'Backend'
+  | 'Databases and messaging'
   | 'Machine learning'
   | 'Tools'
 
@@ -27,8 +29,11 @@ export const skillGroups = [
       'data visualisation',
       'dplyr',
       'ggplot2',
+      'ggridges',
       'purrr',
       'readr',
+      'readxl',
+      'lubridate',
       'DuckDB',
       'Matplotlib',
       'Seaborn',
@@ -36,29 +41,32 @@ export const skillGroups = [
     ],
   },
   {
-    name: 'Web and databases',
+    name: 'Frontend',
+    items: ['React.js', 'Next.js', 'Astro', 'Tailwind CSS', 'Ant Design', 'Vite'],
+  },
+  {
+    name: 'Backend',
     items: [
-      'Laravel',
-      'React.js',
-      'Next.js',
+      'Gin',
       'NestJS',
       'Express.js',
-      'Gin',
+      'Laravel',
       'Flask',
       'FastAPI',
       'Streamlit',
-      'MongoDB',
-      'PostgreSQL',
-      'MySQL',
-      'Redis',
-      'Kafka',
-      'RabbitMQ',
+      'Prisma',
+      'WordPress',
     ],
+  },
+  {
+    name: 'Databases and messaging',
+    items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Kafka', 'RabbitMQ'],
   },
   {
     name: 'Machine learning',
     items: [
       'scikit-learn',
+      'SHAP',
       'YOLOv8',
       'PyTorch',
       'OpenCV',
@@ -70,6 +78,9 @@ export const skillGroups = [
     name: 'Tools',
     items: [
       'Docker',
+      'Git',
+      'Nginx',
+      'Caddy',
       'Tableau Public',
       'Google Colab',
       'Microsoft Word',
@@ -91,8 +102,10 @@ export const skills: Record<SkillCategory, Skill[]> = {
   All: allSkillsData,
   Programming: allSkillsData.filter((skill) => skill.category === 'Programming'),
   Data: allSkillsData.filter((skill) => skill.category === 'Data'),
-  'Web and databases': allSkillsData.filter(
-    (skill) => skill.category === 'Web and databases',
+  Frontend: allSkillsData.filter((skill) => skill.category === 'Frontend'),
+  Backend: allSkillsData.filter((skill) => skill.category === 'Backend'),
+  'Databases and messaging': allSkillsData.filter(
+    (skill) => skill.category === 'Databases and messaging',
   ),
   'Machine learning': allSkillsData.filter(
     (skill) => skill.category === 'Machine learning',

@@ -431,7 +431,7 @@ export const projects: Project[] = [
         caption: 'Sign in',
       },
     ],
-    github: 'https://github.com/anissatrilahitani/bengkel',
+    github: 'https://github.com/anissatrilahitani/kinetra',
     featured: true,
     period: 'Dec 2026 – present',
     kind: 'Web project · In progress',

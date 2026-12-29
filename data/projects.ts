@@ -24,6 +24,28 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'ireland-public-info-assistant',
+    title: 'Ireland Public Information Assistant',
+    description:
+      'Cited answers on Irish employment leave and pay. The tool quotes saved Citizens Information pages and refuses questions those pages do not support.',
+    longDescription:
+      'Applied AI portfolio project for roles that need a source, a citation, and a clear refusal. I saved 12 public Citizens Information employment pages, split them into 228 sections, and compared BM25, sentence embeddings, and a hybrid. Validation chose embedding retrieval with a refusal threshold of 0.55. The answer is a quote from one saved page. It is not legal advice, and the small hand-written question sets are not evidence that the tool is ready for live HR use.',
+    technologies: ['Python', 'sentence-transformers', 'Streamlit', 'FastAPI'],
+    achievements: [
+      'Built a retrieval corpus from 12 Citizens Information pages on leave, public holidays, sick pay, and the minimum wage.',
+      'Compared BM25, embeddings, and hybrid retrieval, then chose the method and threshold on 11 validation questions.',
+      'On 24 held-out test questions, embedding retrieval scored 24/24, with 18/18 citations and 0 false answers.',
+      'On a later challenge set of 8 questions, the selected method scored 8/8. Some earlier challenge failures were inspected before the final retrieval rules were fixed.',
+      'Published a public Streamlit demo that quotes the saved page or refuses when the pages do not support the question.',
+    ],
+    image: '/images/projects/assistant.svg',
+    github: 'https://github.com/anissatrilahitani/ireland-public-info-assistant',
+    liveUrl: 'https://ireland-public-info-assistant.streamlit.app',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Applied AI project',
+  },
+  {
     id: 'ireland-electricity-demand',
     title: 'Ireland Electricity Demand Forecast',
     description:

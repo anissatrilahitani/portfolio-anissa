@@ -37,11 +37,26 @@ export const skillGroups = [
   },
   {
     name: 'Web and databases',
-    items: ['Laravel', 'React.js', 'NestJS', 'Flask', 'FastAPI', 'MongoDB'],
+    items: [
+      'Laravel',
+      'React.js',
+      'NestJS',
+      'Flask',
+      'FastAPI',
+      'Streamlit',
+      'MongoDB',
+    ],
   },
   {
     name: 'Machine learning',
-    items: ['scikit-learn', 'YOLOv8', 'PyTorch', 'OpenCV', 'TensorFlow Lite'],
+    items: [
+      'scikit-learn',
+      'YOLOv8',
+      'PyTorch',
+      'OpenCV',
+      'TensorFlow Lite',
+      'sentence-transformers',
+    ],
   },
   {
     name: 'Tools',

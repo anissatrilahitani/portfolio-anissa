@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Ireland public information assistant">
+  <rect width="320" height="200" fill="#E8F1FA"/>
+  <rect x="28" y="36" width="264" height="128" rx="10" fill="#fff"/>
+  <rect x="48" y="58" width="168" height="18" rx="4" fill="#1B2A41"/>
+  <rect x="48" y="86" width="224" height="12" rx="3" fill="#D7E4F2"/>
+  <rect x="48" y="106" width="196" height="12" rx="3" fill="#D7E4F2"/>
+  <rect x="48" y="126" width="92" height="18" rx="4" fill="#2F6F9F"/>
+  <text x="40" y="28" font-family="Nunito Sans, sans-serif" font-size="13" font-weight="700" fill="#1B2A41">Cited answer · refuse if unsupported</text>
+</svg>

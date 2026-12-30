@@ -94,9 +94,10 @@ export function LabHome() {
             </p>
             <p>
               I analyse Irish public data in <b>Python, R, SQL and Tableau</b>,
-              including house prices, hospital waiting lists, card payments and
-              electricity demand. I have also built a card-fraud review model,
-              a cited Ireland employment assistant, and a YOLOv8 sign-language
+              including rents, house prices, hospital waiting lists, card payments and
+              electricity demand. I have also built a rent and affordability
+              monitor, a card-fraud review model, a cited Ireland employment
+              assistant, and a YOLOv8 sign-language
               learning system. My bachelor&apos;s
               degree is in Informatics Engineering from{' '}
               <a className="hl" href="https://uinsgd.ac.id">

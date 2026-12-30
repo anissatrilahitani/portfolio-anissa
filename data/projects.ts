@@ -33,6 +33,41 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'ireland-rent-affordability',
+    title: 'Ireland Rent and Affordability Monitor',
+    description:
+      'RTB and CSO monitor of new and existing tenancy rents. In 2026 Q2 a new national rent was €1,953, and it took 43.2% of average monthly earnings.',
+    longDescription:
+      'Data analyst portfolio project on Irish rents and affordability. I read the RTB/ESRI Rent Index for new and existing tenancies, cleaned the tables in SQL, and matched each quarter to CSO average weekly earnings. The standardised new-tenancy rent is not the rent on one listing, and the pay comparison uses a national average rather than a household budget. Completions are shown one quarter later, because the rent index currently ends in 2026 Q2 and dwelling completions run to 2026 Q3.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Tableau', 'JavaScript'],
+    achievements: [
+      'Checked the 2026 Q2 RTB figures: national new-tenancy rent €1,953, up 12.8%, and existing-tenancy rent €1,548, up 4.3%.',
+      'Showed that Dublin new-tenancy rent was €2,449, while new rents outside the Greater Dublin Area rose 17.9%.',
+      'Compared rent with national average monthly earnings: 43.2% for a new national rent and 54.2% for a new Dublin rent.',
+      'Added CSO completions: 10,154 new homes in 2026 Q3, with the four Dublin authorities at 36.6% of the total.',
+      'Published an interactive monitor with county rents, regional trends, and the limits of the standardised average.',
+    ],
+    image: '/images/projects/rent.jpg',
+    gallery: [
+      {
+        src: '/images/projects/rent.jpg',
+        alt: 'Ireland Rent and Affordability Monitor headline figures and county rents',
+        caption: 'Rent and affordability monitor',
+      },
+      {
+        src: '/images/projects/rent-charts.jpg',
+        alt: 'National, regional and Dublin rent charts with new dwelling completions',
+        caption: 'Rent trends and new homes completed',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/ireland-rent-affordability',
+    liveUrl: 'https://ireland-rent-affordability.vercel.app/',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data analyst project',
+    categories: ['data'],
+  },
+  {
     id: 'ireland-public-info-assistant',
     title: 'Ireland Public Information Assistant',
     description:

@@ -33,6 +33,45 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'ireland-goods-trade',
+    title: 'Ireland Goods Trade and Pharma Export Monitor',
+    description:
+      'CSO goods-trade monitor. October 2026 exports were €18.84bn, while January to October exports were 22.7% lower than in 2025.',
+    longDescription:
+      'Data analyst portfolio project on Ireland merchandise trade. I cleaned CSO tables TSM09, TSM10 and TSM13 in SQL, checked the October 2026 headlines against the published release, and built a Power BI report. October exports rose 16.2% on the year, but January to October exports fell 22.7%, mainly because pharmaceutical exports and exports to the United States fell. These are customs values for goods, not services or royalties.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Power BI'],
+    achievements: [
+      'Matched the October 2026 CSO headlines: exports €18.84bn, imports €16.33bn, and a trade balance of €2.51bn.',
+      'Showed that pharmaceutical exports were €6.99bn in October, 37.1% of world goods exports.',
+      'Compared January to October 2026 with 2025: exports €174.18bn, down 22.7%; pharma down 48.5%; United States exports down 56.7%.',
+      'Ranked October destinations, led by the United States at €4.73bn, then the Netherlands and Great Britain.',
+      'Published a four-page Power BI report covering overview, products, destinations, and the limits of the customs figures.',
+    ],
+    image: '/images/projects/goods-trade.jpg',
+    gallery: [
+      {
+        src: '/images/projects/goods-trade.jpg',
+        alt: 'Power BI overview of Ireland goods trade in October 2026',
+        caption: 'Goods trade overview',
+      },
+      {
+        src: '/images/projects/goods-trade-products.jpg',
+        alt: 'Power BI page of the largest Irish export products',
+        caption: 'Export products',
+      },
+      {
+        src: '/images/projects/goods-trade-destinations.jpg',
+        alt: 'Power BI page of Ireland export destinations and pharmaceutical partners',
+        caption: 'Export destinations',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/ireland-goods-trade',
+    featured: true,
+    period: 'Dec 2026',
+    kind: 'Data analyst project',
+    categories: ['data'],
+  },
+  {
     id: 'ireland-rent-affordability',
     title: 'Ireland Rent and Affordability Monitor',
     description:

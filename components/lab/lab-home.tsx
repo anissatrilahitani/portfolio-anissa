@@ -93,9 +93,9 @@ export function LabHome() {
               .
             </p>
             <p>
-              I analyse Irish public data in <b>Python, R, SQL and Tableau</b>,
-              including rents, house prices, hospital waiting lists, card payments and
-              electricity demand. I have also built a rent and affordability
+              I analyse Irish public data in <b>Python, R, SQL, Power BI and Tableau</b>,
+              including goods trade, rents, house prices, hospital waiting lists, card payments and
+              electricity demand. I have also built a goods trade monitor, a rent and affordability
               monitor, a card-fraud review model, a cited Ireland employment
               assistant, and a YOLOv8 sign-language
               learning system. My bachelor&apos;s

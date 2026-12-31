@@ -37,6 +37,7 @@ export const skillGroups = [
       'DuckDB',
       'Matplotlib',
       'Seaborn',
+      'Power BI',
       'Tableau',
     ],
   },

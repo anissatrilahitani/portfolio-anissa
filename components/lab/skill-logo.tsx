@@ -8,6 +8,10 @@ const simpleIcon = (slug: string) => `https://cdn.simpleicons.org/${slug}`
 const tableau =
   'https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tableau.svg'
 
+// Power BI was removed from later Simple Icons releases with other Microsoft marks.
+const powerBi =
+  'https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/powerbi.svg'
+
 // Only official logos. Skills without one (SQL, Excel, tidyverse packages,
 // YOLOv8, Office apps) stay as text rather than borrowing a look-alike.
 const logos: Record<string, string> = {
@@ -24,6 +28,7 @@ const logos: Record<string, string> = {
   DuckDB: simpleIcon('duckdb'),
   Tableau: tableau,
   'Tableau Public': tableau,
+  'Power BI': powerBi,
   Laravel: devicon('laravel'),
   'React.js': devicon('react'),
   'Next.js': devicon('nextjs'),

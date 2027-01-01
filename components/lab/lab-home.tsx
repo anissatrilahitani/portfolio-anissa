@@ -93,9 +93,9 @@ export function LabHome() {
               .
             </p>
             <p>
-              I analyse Irish public data in <b>Python, R, SQL, Power BI and Tableau</b>,
-              including Exchequer tax receipts, data centre electricity, goods trade, rents, house prices, hospital waiting
-              lists, card payments and electricity demand. I have also built an Exchequer tax monitor, a data centre
+              I analyse data in <b>Python, R, SQL, Power BI and Tableau</b>,
+              including customer retention, Exchequer tax receipts, data centre electricity, goods trade, rents, house prices, hospital waiting
+              lists, card payments and electricity demand. I have also built a customer retention review, an Exchequer tax monitor, a data centre
               electricity monitor, a goods trade monitor, a rent and affordability
               monitor, a card-fraud review model, a cited Ireland employment
               assistant, and a YOLOv8 sign-language

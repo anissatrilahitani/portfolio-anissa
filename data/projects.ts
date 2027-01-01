@@ -33,6 +33,58 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'retail-customer-retention',
+    title: 'Retail Customer Retention Review',
+    description:
+      'Customer retention review. Customers quiet for 91 to 180 days bought again at 45.5%, and 40 high-value customers who did not return held £173,489 of trailing revenue.',
+    longDescription:
+      'Customer analytics portfolio project on real online retail transactions. I cleaned the UCI Online Retail II invoices in SQL, defined a quiet-customer rule, and tested it on a holdout from 9 September 2011 to 8 December 2011. Active customers bought again at 69.0%. At-risk customers bought again at 45.5%. A missing later order is not a closed account, and the file has no campaign, so the figures show past revenue at risk rather than revenue a retention offer would save.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Power BI'],
+    achievements: [
+      'Scored 5,253 customers on 9 September 2011 and checked who bought again in the next 90 days.',
+      'Found return rates of 69.0% for active customers, 45.5% for at-risk customers, and 23.0% for lapsed customers.',
+      'Showed that the top value quintile held 77.8% of trailing revenue, with a cutoff of £1,547.',
+      'Listed 40 high-value at-risk customers who did not return, with £173,489 of trailing revenue.',
+      'Published a five-page Power BI report and a briefing PDF covering return rates, customer value, the watchlist, and the limits of the holdout.',
+    ],
+    image: '/images/projects/retention.jpg',
+    gallery: [
+      {
+        src: '/images/projects/retention.jpg',
+        alt: 'Power BI overview of customer return rates after 9 September 2011',
+        caption: 'Retention overview',
+      },
+      {
+        src: '/images/projects/retention-returned.jpg',
+        alt: 'Power BI page of return rates by status and order history',
+        caption: 'Who returned',
+      },
+      {
+        src: '/images/projects/retention-value.jpg',
+        alt: 'Power BI page of return rates by value quintile and merchandise value by country',
+        caption: 'Customer value',
+      },
+      {
+        src: '/images/projects/retention-watchlist.jpg',
+        alt: 'Power BI page of high-value customers who had gone quiet',
+        caption: 'Watchlist',
+      },
+      {
+        src: '/images/projects/retention-methods.jpg',
+        alt: 'Power BI methods page for the customer retention holdout',
+        caption: 'Methods',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/retail-customer-retention',
+    extraUrl:
+      'https://github.com/anissatrilahitani/retail-customer-retention/blob/main/memo/retail-customer-retention-briefing.pdf',
+    extraLabel: 'Briefing PDF',
+    featured: true,
+    period: 'Jan 2027',
+    kind: 'Data analyst project',
+    categories: ['data'],
+  },
+  {
     id: 'ireland-exchequer-tax',
     title: 'Ireland Exchequer and Corporation Tax Monitor',
     description:

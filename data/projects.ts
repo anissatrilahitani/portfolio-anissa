@@ -330,6 +330,7 @@ export const projects: Project[] = [
       'On the later test period, gradient boosting had MAE 106.01 MW and MAPE 2.46%, against 138.63 MW and 3.19% for last week.',
       'Flagged the remaining risk: evening-peak bias of −58.6 MW, and under-forecasts in 71.1% of 17:00–19:00 hours.',
       'Served the evaluation page and forecast outputs from a small FastAPI app.',
+      'Published a briefing PDF covering the test result, the evening-peak review rule, and the limits of the forecast.',
     ],
     image: '/images/projects/electricity.jpg',
     gallery: [
@@ -340,6 +341,9 @@ export const projects: Project[] = [
       },
     ],
     github: 'https://github.com/anissatrilahitani/ireland-electricity-demand',
+    extraUrl:
+      'https://github.com/anissatrilahitani/ireland-electricity-demand/blob/main/memo/ireland-electricity-demand-briefing.pdf',
+    extraLabel: 'Briefing PDF',
     featured: false,
     period: 'Dec 2026',
     kind: 'Data science project',
@@ -358,6 +362,7 @@ export const projects: Project[] = [
       'Chose the hold threshold on validation by lowest expected cost, using €6 for a held legitimate payment and the transaction amount for a missed fraud.',
       'On 56,962 later test transactions, precision was 89.5% and recall was 68.0%, with 6 legitimate payments held.',
       'Explained the selected model with SHAP and served scores from FastAPI.',
+      'Published a briefing PDF covering the hold threshold, test cost, and the limits of the 2013 extract.',
     ],
     image: '/images/projects/fraud.jpg',
     gallery: [
@@ -368,6 +373,9 @@ export const projects: Project[] = [
       },
     ],
     github: 'https://github.com/anissatrilahitani/card-fraud-risk',
+    extraUrl:
+      'https://github.com/anissatrilahitani/card-fraud-risk/blob/main/memo/card-fraud-risk-briefing.pdf',
+    extraLabel: 'Briefing PDF',
     featured: true,
     period: 'Dec 2026',
     kind: 'Machine learning project',

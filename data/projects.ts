@@ -33,6 +33,63 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'ireland-data-centre-electricity',
+    title: 'Ireland Data Centre Electricity Monitor',
+    description:
+      'CSO meter monitor. In 2025 data centres used 7,663 GWh, 23.2% of Ireland\'s 32,986 GWh metered electricity.',
+    longDescription:
+      'Data analyst portfolio project on Ireland metered electricity. I cleaned the CSO meter tables and the SEAI generation file in SQL, checked the 2025 headlines against the 7 July 2026 releases, and built a seven-page Power BI report. Data centres used 7,663 GWh, close to the 9,075 GWh residential total. County tables do not isolate data centres, and the hourly page covers only DG10 and TCON. These figures are metered consumption, not system demand.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Power BI'],
+    achievements: [
+      'Matched the 2025 CSO headlines: data centres 7,663 GWh, share 23.2%, rise 9.9%, and a metered total of 32,986 GWh.',
+      'Compared data centres with households at 9,075 GWh and large energy users at 10,812 GWh.',
+      'Showed the quarterly path from 291 GWh in Q1 2015 to 1,991 GWh in Q4 2025.',
+      'Kept county tables honest: Dublin non-residential use was 4,235 GWh, and not coded non-residential use was 9,966 GWh.',
+      'Published a seven-page Power BI report and a briefing PDF covering customers, counties, the hourly DG10 and TCON profile, and the limits of the meter tables.',
+    ],
+    image: '/images/projects/data-centre.jpg',
+    gallery: [
+      {
+        src: '/images/projects/data-centre.jpg',
+        alt: 'Power BI overview of Ireland data centre electricity in 2025',
+        caption: 'Electricity overview',
+      },
+      {
+        src: '/images/projects/data-centre-pages.jpg',
+        alt: 'Power BI page comparing data centres with other metered customers',
+        caption: 'Data centres',
+      },
+      {
+        src: '/images/projects/data-centre-customers.jpg',
+        alt: 'Power BI page of tariff groups, residential meters and EV charge points',
+        caption: 'Customers',
+      },
+      {
+        src: '/images/projects/data-centre-counties.jpg',
+        alt: 'Power BI page of county and Dublin district metered consumption',
+        caption: 'Counties',
+      },
+      {
+        src: '/images/projects/data-centre-hours.jpg',
+        alt: 'Power BI page of the hourly profile of DG10 and TCON users',
+        caption: 'Large users',
+      },
+      {
+        src: '/images/projects/data-centre-supply.jpg',
+        alt: 'Power BI page of SEAI generation mix and the 2026 to 2030 illustration',
+        caption: 'Supply',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/ireland-data-centre-electricity',
+    extraUrl:
+      'https://github.com/anissatrilahitani/ireland-data-centre-electricity/blob/main/memo/ireland-data-centre-electricity-briefing.pdf',
+    extraLabel: 'Briefing PDF',
+    featured: true,
+    period: 'Jan 2027',
+    kind: 'Data analyst project',
+    categories: ['data'],
+  },
+  {
     id: 'ireland-goods-trade',
     title: 'Ireland Goods Trade and Pharma Export Monitor',
     description:

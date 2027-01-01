@@ -12,6 +12,7 @@ import {
   Camera,
   Code2,
   Database,
+  Gift,
   Github,
   GraduationCap,
   Linkedin,
@@ -20,6 +21,7 @@ import {
   Plus,
   School,
   Server,
+  ShoppingBasket,
   Users,
   Wrench,
   type LucideIcon,
@@ -33,11 +35,7 @@ import {
   thesis,
   type ProjectCategory,
 } from '@/data/projects'
-import {
-  experiences,
-  otherExperience,
-  additionalExperience,
-} from '@/data/experience'
+import { experiences, additionalExperience } from '@/data/experience'
 import { education, certifications } from '@/data/education'
 import { skillGroups } from '@/data/skills'
 
@@ -56,6 +54,8 @@ const experienceIcons: Record<string, LucideIcon> = {
   'sdn-awilega': School,
   'freelance-social': Camera,
   dpmptsp: BarChart3,
+  'food-sales': ShoppingBasket,
+  'small-gift': Gift,
   'tkm-teacher': BookOpen,
 }
 
@@ -181,29 +181,30 @@ export function LabHome() {
             role="group"
             aria-label="Filter projects by type"
           >
-            {[{ id: 'all' as const, label: 'All' }, ...projectCategories].map(
-              (item) => {
-                const count =
-                  item.id === 'all'
-                    ? projects.length
+            {[
+              { id: 'all' as const, label: 'All' },
+              { id: 'selected' as const, label: 'Top 3' },
+              ...projectCategories,
+            ].map((item) => {
+              const count =
+                item.id === 'all'
+                  ? projects.length
+                  : item.id === 'selected'
+                    ? selectedProjectIds.length
                     : projects.filter((p) => p.categories.includes(item.id))
                         .length
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    aria-pressed={filter === item.id}
-                    onClick={() => setFilter(item.id)}
-                  >
-                    {item.label} <span>{count}</span>
-                  </button>
-                )
-              },
-            )}
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  aria-pressed={filter === item.id}
+                  onClick={() => setFilter(item.id)}
+                >
+                  {item.label} <span>{count}</span>
+                </button>
+              )
+            })}
           </div>
-          {filter === 'selected' && (
-            <p className="lab-selected-note">Selected projects</p>
-          )}
           {visibleProjects.map((project) => (
             <article className="lab-pub" key={project.id}>
               <div className="lab-th">
@@ -331,14 +332,6 @@ export function LabHome() {
                 </li>
               )
             })}
-          </ul>
-          <p className="lab-other-label">Other experience</p>
-          <ul className="lab-certs">
-            {otherExperience.map((item) => (
-              <li key={item.id}>
-                {item.title} · {item.period}
-              </li>
-            ))}
           </ul>
           <ul className="lab-certs">
             {additionalExperience.map((item) => (

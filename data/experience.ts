@@ -57,6 +57,34 @@ export const experiences: Experience[] = [
     type: 'freelance',
   },
   {
+    id: 'food-sales',
+    title: 'Part-time Food Sales Assistant',
+    company: 'Local food seller',
+    location: 'Indonesia',
+    startDate: 'Mar 2024',
+    endDate: 'Apr 2025',
+    description:
+      'Sold food such as risol and packed rice meals on university class days, usually from 8:00 to 16:00.',
+    achievements: [
+      'Sold food such as risol and packed rice meals on university class days, usually from 8:00 to 16:00.',
+    ],
+    type: 'work',
+  },
+  {
+    id: 'small-gift',
+    title: 'Small Gift Business',
+    company: 'Bouquets and balloons',
+    location: 'Indonesia',
+    startDate: 'Jan 2024',
+    endDate: 'May 2025',
+    description:
+      'Took customer orders on WhatsApp with a small team of friends, then helped make and send flower bouquets and balloons.',
+    achievements: [
+      'Took customer orders on WhatsApp with a small team of friends, then helped make and send flower bouquets and balloons.',
+    ],
+    type: 'work',
+  },
+  {
     id: 'tkm-teacher',
     title: 'English and Mathematics Teacher',
     company: 'TKM Lansia Berkah',
@@ -69,19 +97,6 @@ export const experiences: Experience[] = [
       'Taught basic English vocabulary and simple mathematics to children in local communities.',
     ],
     type: 'work',
-  },
-]
-
-export const otherExperience = [
-  {
-    id: 'food-sales',
-    title: 'Part-time food sales',
-    period: 'Mar 2024 – Apr 2025',
-  },
-  {
-    id: 'small-gift',
-    title: 'Small gift orders on WhatsApp',
-    period: 'Jan 2024 – May 2025',
   },
 ]
 

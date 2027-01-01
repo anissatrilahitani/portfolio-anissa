@@ -27,6 +27,10 @@ export const news = [
     text: 'Published a Power BI monitor of Ireland data centre electricity, using the CSO meter tables and SEAI generation figures.',
   },
   {
+    date: 'Dec 2026',
+    text: 'Published portfolio projects on Ireland goods trade, rents and affordability, Dublin house prices, hospital waiting lists, card payments, card-fraud risk, Ireland electricity demand, and a cited Ireland employment assistant.',
+  },
+  {
     date: 'Autumn 2026',
     text: 'Completed UCD coursework in R and Python, including Eurostat internet use, Dublin cycling and weather, car sales, customer churn and Ireland earnings.',
   },
@@ -37,10 +41,6 @@ export const news = [
 ]
 
 export const newsMore = [
-  {
-    date: 'Dec 2026',
-    text: 'Published portfolio projects on Ireland goods trade, rents and affordability, Dublin house prices, hospital waiting lists, card payments, card-fraud risk, Ireland electricity demand, and a cited Ireland employment assistant.',
-  },
   {
     date: '2025',
     text: 'Graduated in Informatics Engineering from UIN Sunan Gunung Djati Bandung.',

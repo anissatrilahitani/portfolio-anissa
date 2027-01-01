@@ -157,6 +157,19 @@ a.hl:hover {
   padding: 0 14px;
 }
 
+.lab-selected-note,
+.lab-other-label {
+  margin: 0;
+  padding: 2px 14px 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.lab-other-label {
+  padding: 12px 0 0;
+}
+
 .lab-filter button {
   display: inline-flex;
   align-items: center;

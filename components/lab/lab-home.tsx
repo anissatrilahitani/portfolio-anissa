@@ -12,7 +12,6 @@ import {
   Camera,
   Code2,
   Database,
-  Gift,
   Github,
   GraduationCap,
   Linkedin,
@@ -21,7 +20,6 @@ import {
   Plus,
   School,
   Server,
-  ShoppingBasket,
   Users,
   Wrench,
   type LucideIcon,
@@ -31,10 +29,15 @@ import { profile, news, newsMore } from '@/data/profile'
 import {
   projects,
   projectCategories,
+  selectedProjectIds,
   thesis,
   type ProjectCategory,
 } from '@/data/projects'
-import { experiences, additionalExperience } from '@/data/experience'
+import {
+  experiences,
+  otherExperience,
+  additionalExperience,
+} from '@/data/experience'
 import { education, certifications } from '@/data/education'
 import { skillGroups } from '@/data/skills'
 
@@ -53,8 +56,6 @@ const experienceIcons: Record<string, LucideIcon> = {
   'sdn-awilega': School,
   'freelance-social': Camera,
   dpmptsp: BarChart3,
-  'food-sales': ShoppingBasket,
-  'small-gift': Gift,
   'tkm-teacher': BookOpen,
 }
 
@@ -66,12 +67,18 @@ export function LabHome() {
   const [ready, setReady] = useState(false)
   const [newsOpen, setNewsOpen] = useState(false)
   const [bibOpen, setBibOpen] = useState(false)
-  const [filter, setFilter] = useState<ProjectCategory | 'all'>('web')
+  const [filter, setFilter] = useState<ProjectCategory | 'all' | 'selected'>(
+    'selected',
+  )
 
   const visibleProjects =
-    filter === 'all'
-      ? projects
-      : projects.filter((project) => project.categories.includes(filter))
+    filter === 'selected'
+      ? selectedProjectIds
+          .map((id) => projects.find((project) => project.id === id))
+          .filter((project) => project !== undefined)
+      : filter === 'all'
+        ? projects
+        : projects.filter((project) => project.categories.includes(filter))
 
   useEffect(() => {
     const id = window.setTimeout(() => setReady(true), 20)
@@ -93,14 +100,10 @@ export function LabHome() {
               .
             </p>
             <p>
-              I analyse data in <b>Python, R, SQL, Power BI and Tableau</b>,
-              including customer retention, Exchequer tax receipts, data centre electricity, goods trade, rents, house prices, hospital waiting
-              lists, card payments and electricity demand. I have also built a customer retention review, an Exchequer tax monitor, a data centre
-              electricity monitor, a goods trade monitor, a rent and affordability
-              monitor, a card-fraud review model, a cited Ireland employment
-              assistant, and a YOLOv8 sign-language
-              learning system. My bachelor&apos;s
-              degree is in Informatics Engineering from{' '}
+              I analyse data in <b>Python, R, SQL, Power BI and Tableau</b>.
+              Recent work covers customer retention, transaction risk, and Irish
+              public finance. My bachelor&apos;s degree is in Informatics
+              Engineering from{' '}
               <a className="hl" href="https://uinsgd.ac.id">
                 UIN Sunan Gunung Djati Bandung
               </a>
@@ -198,6 +201,9 @@ export function LabHome() {
               },
             )}
           </div>
+          {filter === 'selected' && (
+            <p className="lab-selected-note">Selected projects</p>
+          )}
           {visibleProjects.map((project) => (
             <article className="lab-pub" key={project.id}>
               <div className="lab-th">
@@ -325,6 +331,14 @@ export function LabHome() {
                 </li>
               )
             })}
+          </ul>
+          <p className="lab-other-label">Other experience</p>
+          <ul className="lab-certs">
+            {otherExperience.map((item) => (
+              <li key={item.id}>
+                {item.title} · {item.period}
+              </li>
+            ))}
           </ul>
           <ul className="lab-certs">
             {additionalExperience.map((item) => (

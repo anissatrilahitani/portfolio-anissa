@@ -33,6 +33,63 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'ireland-exchequer-tax',
+    title: 'Ireland Exchequer and Corporation Tax Monitor',
+    description:
+      'Exchequer tax monitor. To end-November 2026, tax receipts were €106.4bn, 7.8% ahead of 2025, and corporation tax was €34.7bn.',
+    longDescription:
+      'Data analyst portfolio project on Ireland Exchequer tax receipts. I cleaned the Department of Finance monthly tax file in SQL, corrected the November 2026 customs figure to the Fiscal Monitor, and checked the end-November headlines against the 3 December 2026 statement. I then built a seven-page Power BI report. Tax receipts were €106.4 billion, up 7.8%. Corporation tax was €34.7 billion. These are Exchequer cash receipts, not CSO general government accrual statistics.',
+    technologies: ['Python', 'SQL', 'DuckDB', 'Power BI'],
+    achievements: [
+      'Matched the November 2026 Fiscal Monitor headlines: tax €106,418 million, up 7.8%, income tax €36,328 million, VAT €24,652 million, and corporation tax €34,669 million.',
+      'Separated the 2025 corporation tax comparison: the Exchequer figure includes CJEU receipts, while the underlying 2025 figure is €29.4 billion.',
+      'Showed that end-Q3 receipts were €78.9 billion, against a cumulative profile of €73.2 billion, with corporation tax driving most of the Q3 gap.',
+      'Used Revenue 2025 figures, excluding CJEU: the top 10 companies paid 56% of net corporation tax, and foreign-owned multinationals paid 87%.',
+      'Published a seven-page Power BI report and a briefing PDF covering tax heads, monthly receipts, the 2026 profile, corporation tax concentration, voted spending, and the limits of the cash figures.',
+    ],
+    image: '/images/projects/exchequer.jpg',
+    gallery: [
+      {
+        src: '/images/projects/exchequer.jpg',
+        alt: 'Power BI overview of Ireland Exchequer tax receipts to end-November 2026',
+        caption: 'Tax overview',
+      },
+      {
+        src: '/images/projects/exchequer-heads.jpg',
+        alt: 'Power BI page comparing 2026 tax heads with the same months of 2025',
+        caption: 'Tax heads',
+      },
+      {
+        src: '/images/projects/exchequer-monthly.jpg',
+        alt: 'Power BI page of monthly corporation tax, income tax and VAT receipts',
+        caption: 'Monthly receipts',
+      },
+      {
+        src: '/images/projects/exchequer-profile.jpg',
+        alt: 'Power BI page comparing completed 2026 quarters with the tax profile',
+        caption: '2026 profile',
+      },
+      {
+        src: '/images/projects/exchequer-corporation.jpg',
+        alt: 'Power BI page of 2025 corporation tax ownership, sector and concentration',
+        caption: 'Corporation tax',
+      },
+      {
+        src: '/images/projects/exchequer-spending.jpg',
+        alt: 'Power BI page of gross voted spending against the November profile',
+        caption: 'Spending',
+      },
+    ],
+    github: 'https://github.com/anissatrilahitani/ireland-exchequer-tax',
+    extraUrl:
+      'https://github.com/anissatrilahitani/ireland-exchequer-tax/blob/main/memo/ireland-exchequer-tax-briefing.pdf',
+    extraLabel: 'Briefing PDF',
+    featured: true,
+    period: 'Jan 2027',
+    kind: 'Data analyst project',
+    categories: ['data'],
+  },
+  {
     id: 'ireland-data-centre-electricity',
     title: 'Ireland Data Centre Electricity Monitor',
     description:

@@ -159,7 +159,7 @@ export const projects: Project[] = [
       'Showed that pharmaceutical exports were €6.99bn in October, 37.1% of world goods exports.',
       'Compared January to October 2026 with 2025: exports €174.18bn, down 22.7%; pharma down 48.5%; United States exports down 56.7%.',
       'Ranked October destinations, led by the United States at €4.73bn, then the Netherlands and Great Britain.',
-      'Published a four-page Power BI report covering overview, products, destinations, and the limits of the customs figures.',
+      'Published a four-page Power BI report and a briefing PDF covering overview, products, destinations, and the limits of the customs figures.',
     ],
     image: '/images/projects/goods-trade.jpg',
     gallery: [
@@ -180,6 +180,9 @@ export const projects: Project[] = [
       },
     ],
     github: 'https://github.com/anissatrilahitani/ireland-goods-trade',
+    extraUrl:
+      'https://github.com/anissatrilahitani/ireland-goods-trade/blob/main/memo/ireland-goods-trade-briefing.pdf',
+    extraLabel: 'Briefing PDF',
     featured: true,
     period: 'Dec 2026',
     kind: 'Data analyst project',

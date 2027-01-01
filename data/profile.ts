@@ -10,10 +10,14 @@ export const profile = {
   headline:
     'MSc student in Data & Computational Science at University College Dublin',
   summary:
-    'MSc student in Data & Computational Science at University College Dublin, with a Bachelor of Informatics Engineering. I analyse Irish public data in Python, R, SQL, Power BI and Tableau, and I have built a data centre electricity monitor, a goods trade monitor, a rent and affordability monitor, a card-fraud review model, a day-ahead electricity demand forecast, and a cited Ireland employment assistant. I am looking for a graduate, internship or junior role in data, software or related technology work.',
+    'MSc student in Data & Computational Science at University College Dublin, with a Bachelor of Informatics Engineering. I analyse Irish public data in Python, R, SQL, Power BI and Tableau, and I have built an Exchequer tax monitor, a data centre electricity monitor, a goods trade monitor, a rent and affordability monitor, a card-fraud review model, a day-ahead electricity demand forecast, and a cited Ireland employment assistant. I am looking for a graduate, internship or junior role in data, software or related technology work.',
 }
 
 export const news = [
+  {
+    date: 'Jan 2027',
+    text: 'Published a Power BI monitor of Ireland Exchequer tax receipts and corporation tax, using the Department of Finance, CSO and Revenue figures to end-November 2026.',
+  },
   {
     date: 'Jan 2027',
     text: 'Published a Power BI monitor of Ireland data centre electricity, using the CSO meter tables and SEAI generation figures.',

@@ -190,7 +190,7 @@ export function LabHome() {
                 item.id === 'all'
                   ? projects.length
                   : item.id === 'selected'
-                    ? selectedProjectIds.length
+                    ? null
                     : projects.filter((p) => p.categories.includes(item.id))
                         .length
               return (
@@ -200,7 +200,8 @@ export function LabHome() {
                   aria-pressed={filter === item.id}
                   onClick={() => setFilter(item.id)}
                 >
-                  {item.label} <span>{count}</span>
+                  {item.label}
+                  {item.id !== 'selected' && <span>{count}</span>}
                 </button>
               )
             })}
